@@ -1,0 +1,818 @@
+[
+  {
+    "id": "apple",
+    "label": "Elma",
+    "category": "Meyve",
+    "article": "Apple"
+  },
+  {
+    "id": "banana",
+    "label": "Muz",
+    "category": "Meyve",
+    "article": "Banana"
+  },
+  {
+    "id": "avocado",
+    "label": "Avokado",
+    "category": "Meyve",
+    "article": "Avocado"
+  },
+  {
+    "id": "strawberry",
+    "label": "Çilek",
+    "category": "Meyve",
+    "article": "Strawberry"
+  },
+  {
+    "id": "lemon",
+    "label": "Limon",
+    "category": "Meyve",
+    "article": "Lemon"
+  },
+  {
+    "id": "pear",
+    "label": "Armut",
+    "category": "Meyve",
+    "article": "Pear"
+  },
+  {
+    "id": "orange",
+    "label": "Portakal",
+    "category": "Meyve",
+    "article": "Orange (fruit)"
+  },
+  {
+    "id": "mandarin",
+    "label": "Mandalina",
+    "category": "Meyve",
+    "article": "Mandarin orange"
+  },
+  {
+    "id": "grapefruit",
+    "label": "Greyfurt",
+    "category": "Meyve",
+    "article": "Grapefruit"
+  },
+  {
+    "id": "quince",
+    "label": "Ayva",
+    "category": "Meyve",
+    "article": "Quince"
+  },
+  {
+    "id": "kiwi",
+    "label": "Kivi",
+    "category": "Meyve",
+    "article": "Kiwifruit"
+  },
+  {
+    "id": "cherry",
+    "label": "Kiraz",
+    "category": "Meyve",
+    "article": "Cherry"
+  },
+  {
+    "id": "sour-cherry",
+    "label": "Vişne",
+    "category": "Meyve",
+    "article": "Prunus cerasus"
+  },
+  {
+    "id": "apricot",
+    "label": "Kayısı",
+    "category": "Meyve",
+    "article": "Apricot"
+  },
+  {
+    "id": "peach",
+    "label": "Şeftali",
+    "category": "Meyve",
+    "article": "Peach"
+  },
+  {
+    "id": "nectarine",
+    "label": "Nektarin",
+    "category": "Meyve",
+    "article": "Nectarine"
+  },
+  {
+    "id": "plum",
+    "label": "Erik",
+    "category": "Meyve",
+    "article": "Plum"
+  },
+  {
+    "id": "grape",
+    "label": "Üzüm",
+    "category": "Meyve",
+    "article": "Grape"
+  },
+  {
+    "id": "watermelon",
+    "label": "Karpuz",
+    "category": "Meyve",
+    "article": "Watermelon"
+  },
+  {
+    "id": "melon",
+    "label": "Kavun",
+    "category": "Meyve",
+    "article": "Cantaloupe"
+  },
+  {
+    "id": "fig",
+    "label": "İncir",
+    "category": "Meyve",
+    "article": "Common fig"
+  },
+  {
+    "id": "pomegranate",
+    "label": "Nar",
+    "category": "Meyve",
+    "article": "Pomegranate"
+  },
+  {
+    "id": "mulberry",
+    "label": "Dut",
+    "category": "Meyve",
+    "article": "Mulberry"
+  },
+  {
+    "id": "blackberry",
+    "label": "Böğürtlen",
+    "category": "Meyve",
+    "article": "Blackberry"
+  },
+  {
+    "id": "raspberry",
+    "label": "Ahududu",
+    "category": "Meyve",
+    "article": "Raspberry"
+  },
+  {
+    "id": "blueberry",
+    "label": "Yaban mersini",
+    "category": "Meyve",
+    "article": "Blueberry"
+  },
+  {
+    "id": "date",
+    "label": "Hurma",
+    "category": "Meyve",
+    "article": "Date palm"
+  },
+  {
+    "id": "persimmon",
+    "label": "Trabzon hurması",
+    "category": "Meyve",
+    "article": "Persimmon"
+  },
+  {
+    "id": "pineapple",
+    "label": "Ananas",
+    "category": "Meyve",
+    "article": "Pineapple"
+  },
+  {
+    "id": "mango",
+    "label": "Mango",
+    "category": "Meyve",
+    "article": "Mango"
+  },
+  {
+    "id": "coconut",
+    "label": "Hindistan cevizi",
+    "category": "Meyve",
+    "article": "Coconut"
+  },
+  {
+    "id": "tomato",
+    "label": "Domates",
+    "category": "Sebze",
+    "article": "Tomato"
+  },
+  {
+    "id": "carrot",
+    "label": "Havuç",
+    "category": "Sebze",
+    "article": "Carrot"
+  },
+  {
+    "id": "cucumber",
+    "label": "Salatalık",
+    "category": "Sebze",
+    "article": "Cucumber"
+  },
+  {
+    "id": "potato",
+    "label": "Patates",
+    "category": "Sebze",
+    "article": "Potato"
+  },
+  {
+    "id": "spinach",
+    "label": "Ispanak",
+    "category": "Sebze",
+    "article": "Spinach"
+  },
+  {
+    "id": "onion",
+    "label": "Soğan",
+    "category": "Sebze",
+    "article": "Onion"
+  },
+  {
+    "id": "garlic",
+    "label": "Sarımsak",
+    "category": "Sebze",
+    "article": "Garlic"
+  },
+  {
+    "id": "eggplant",
+    "label": "Patlıcan",
+    "category": "Sebze",
+    "article": "Eggplant"
+  },
+  {
+    "id": "zucchini",
+    "label": "Kabak",
+    "category": "Sebze",
+    "article": "Zucchini"
+  },
+  {
+    "id": "red-pepper",
+    "label": "Kapya biber",
+    "category": "Sebze",
+    "article": "Bell pepper"
+  },
+  {
+    "id": "green-pepper",
+    "label": "Yeşil biber",
+    "category": "Sebze",
+    "article": "Chili pepper"
+  },
+  {
+    "id": "broccoli",
+    "label": "Brokoli",
+    "category": "Sebze",
+    "article": "Broccoli"
+  },
+  {
+    "id": "cauliflower",
+    "label": "Karnabahar",
+    "category": "Sebze",
+    "article": "Cauliflower"
+  },
+  {
+    "id": "cabbage",
+    "label": "Lahana",
+    "category": "Sebze",
+    "article": "Cabbage"
+  },
+  {
+    "id": "red-cabbage",
+    "label": "Kırmızı lahana",
+    "category": "Sebze",
+    "article": "Red cabbage"
+  },
+  {
+    "id": "lettuce",
+    "label": "Marul",
+    "category": "Sebze",
+    "article": "Lettuce"
+  },
+  {
+    "id": "leek",
+    "label": "Pırasa",
+    "category": "Sebze",
+    "article": "Leek"
+  },
+  {
+    "id": "celery",
+    "label": "Kereviz",
+    "category": "Sebze",
+    "article": "Celeriac"
+  },
+  {
+    "id": "radish",
+    "label": "Turp",
+    "category": "Sebze",
+    "article": "Radish"
+  },
+  {
+    "id": "beetroot",
+    "label": "Pancar",
+    "category": "Sebze",
+    "article": "Beetroot"
+  },
+  {
+    "id": "okra",
+    "label": "Bamya",
+    "category": "Sebze",
+    "article": "Okra"
+  },
+  {
+    "id": "green-bean",
+    "label": "Taze fasulye",
+    "category": "Sebze",
+    "article": "Green bean"
+  },
+  {
+    "id": "pea",
+    "label": "Bezelye",
+    "category": "Sebze",
+    "article": "Pea"
+  },
+  {
+    "id": "pumpkin",
+    "label": "Bal kabağı",
+    "category": "Sebze",
+    "article": "Pumpkin"
+  },
+  {
+    "id": "artichoke",
+    "label": "Enginar",
+    "category": "Sebze",
+    "article": "Artichoke"
+  },
+  {
+    "id": "asparagus",
+    "label": "Kuşkonmaz",
+    "category": "Sebze",
+    "article": "Asparagus"
+  },
+  {
+    "id": "mushroom",
+    "label": "Mantar",
+    "category": "Sebze",
+    "article": "Agaricus bisporus"
+  },
+  {
+    "id": "sweet-potato",
+    "label": "Tatlı patates",
+    "category": "Sebze",
+    "article": "Sweet potato"
+  },
+  {
+    "id": "corn",
+    "label": "Mısır",
+    "category": "Sebze",
+    "article": "Sweet corn"
+  },
+  {
+    "id": "parsley",
+    "label": "Maydanoz",
+    "category": "Yeşillik",
+    "article": "Parsley"
+  },
+  {
+    "id": "dill",
+    "label": "Dereotu",
+    "category": "Yeşillik",
+    "article": "Dill"
+  },
+  {
+    "id": "mint",
+    "label": "Nane",
+    "category": "Yeşillik",
+    "article": "Mentha"
+  },
+  {
+    "id": "basil",
+    "label": "Fesleğen",
+    "category": "Yeşillik",
+    "article": "Basil"
+  },
+  {
+    "id": "coriander",
+    "label": "Kişniş",
+    "category": "Yeşillik",
+    "article": "Coriander"
+  },
+  {
+    "id": "arugula",
+    "label": "Roka",
+    "category": "Yeşillik",
+    "article": "Eruca vesicaria"
+  },
+  {
+    "id": "cress",
+    "label": "Tere",
+    "category": "Yeşillik",
+    "article": "Garden cress"
+  },
+  {
+    "id": "chard",
+    "label": "Pazı",
+    "category": "Yeşillik",
+    "article": "Chard"
+  },
+  {
+    "id": "spring-onion",
+    "label": "Taze soğan",
+    "category": "Yeşillik",
+    "article": "Scallion"
+  },
+  {
+    "id": "milk",
+    "label": "Süt",
+    "category": "Süt ürünleri",
+    "article": "Milk"
+  },
+  {
+    "id": "yogurt",
+    "label": "Yoğurt",
+    "category": "Süt ürünleri",
+    "article": "Yogurt"
+  },
+  {
+    "id": "white-cheese",
+    "label": "Beyaz peynir",
+    "category": "Süt ürünleri",
+    "article": "Beyaz peynir"
+  },
+  {
+    "id": "kashar",
+    "label": "Kaşar peyniri",
+    "category": "Süt ürünleri",
+    "article": "Kashkaval"
+  },
+  {
+    "id": "curd",
+    "label": "Lor peyniri",
+    "category": "Süt ürünleri",
+    "article": "Curd"
+  },
+  {
+    "id": "butter",
+    "label": "Tereyağı",
+    "category": "Süt ürünleri",
+    "article": "Butter"
+  },
+  {
+    "id": "cream",
+    "label": "Krema",
+    "category": "Süt ürünleri",
+    "article": "Cream"
+  },
+  {
+    "id": "kefir",
+    "label": "Kefir",
+    "category": "Süt ürünleri",
+    "article": "Kefir"
+  },
+  {
+    "id": "ayran",
+    "label": "Ayran",
+    "category": "Süt ürünleri",
+    "article": "Ayran"
+  },
+  {
+    "id": "egg",
+    "label": "Yumurta",
+    "category": "Yumurta",
+    "article": "Egg as food"
+  },
+  {
+    "id": "quail-egg",
+    "label": "Bıldırcın yumurtası",
+    "category": "Yumurta",
+    "article": "Quail eggs"
+  },
+  {
+    "id": "beef",
+    "label": "Dana eti",
+    "category": "Et ve tavuk",
+    "article": "Beef"
+  },
+  {
+    "id": "mince",
+    "label": "Kıyma",
+    "category": "Et ve tavuk",
+    "article": "Ground beef"
+  },
+  {
+    "id": "lamb",
+    "label": "Kuzu eti",
+    "category": "Et ve tavuk",
+    "article": "Lamb and mutton"
+  },
+  {
+    "id": "chicken",
+    "label": "Tavuk",
+    "category": "Et ve tavuk",
+    "article": "Chicken as food"
+  },
+  {
+    "id": "turkey",
+    "label": "Hindi eti",
+    "category": "Et ve tavuk",
+    "article": "Turkey as food"
+  },
+  {
+    "id": "salmon",
+    "label": "Somon",
+    "category": "Balık ve deniz ürünleri",
+    "article": "Salmon as food"
+  },
+  {
+    "id": "anchovy",
+    "label": "Hamsi",
+    "category": "Balık ve deniz ürünleri",
+    "article": "European anchovy"
+  },
+  {
+    "id": "sea-bass",
+    "label": "Levrek",
+    "category": "Balık ve deniz ürünleri",
+    "article": "European seabass"
+  },
+  {
+    "id": "sea-bream",
+    "label": "Çipura",
+    "category": "Balık ve deniz ürünleri",
+    "article": "Gilt-head bream"
+  },
+  {
+    "id": "tuna",
+    "label": "Ton balığı",
+    "category": "Balık ve deniz ürünleri",
+    "article": "Canned fish"
+  },
+  {
+    "id": "shrimp",
+    "label": "Karides",
+    "category": "Balık ve deniz ürünleri",
+    "article": "Shrimp and prawn as food"
+  },
+  {
+    "id": "red-lentil",
+    "label": "Kırmızı mercimek",
+    "category": "Bakliyat",
+    "article": "Lentil"
+  },
+  {
+    "id": "green-lentil",
+    "label": "Yeşil mercimek",
+    "category": "Bakliyat",
+    "article": "Lentil"
+  },
+  {
+    "id": "chickpea",
+    "label": "Nohut",
+    "category": "Bakliyat",
+    "article": "Chickpea"
+  },
+  {
+    "id": "white-bean",
+    "label": "Kuru fasulye",
+    "category": "Bakliyat",
+    "article": "Navy bean"
+  },
+  {
+    "id": "kidney-bean",
+    "label": "Barbunya",
+    "category": "Bakliyat",
+    "article": "Borlotti bean"
+  },
+  {
+    "id": "black-eyed-pea",
+    "label": "Börülce",
+    "category": "Bakliyat",
+    "article": "Black-eyed pea"
+  },
+  {
+    "id": "rice",
+    "label": "Pirinç",
+    "category": "Tahıl ve makarna",
+    "article": "Rice"
+  },
+  {
+    "id": "bulgur",
+    "label": "Bulgur",
+    "category": "Tahıl ve makarna",
+    "article": "Bulgur"
+  },
+  {
+    "id": "oat",
+    "label": "Yulaf",
+    "category": "Tahıl ve makarna",
+    "article": "Rolled oats"
+  },
+  {
+    "id": "pasta",
+    "label": "Makarna",
+    "category": "Tahıl ve makarna",
+    "article": "Pasta"
+  },
+  {
+    "id": "flour",
+    "label": "Un",
+    "category": "Tahıl ve makarna",
+    "article": "Flour"
+  },
+  {
+    "id": "semolina",
+    "label": "İrmik",
+    "category": "Tahıl ve makarna",
+    "article": "Semolina"
+  },
+  {
+    "id": "vermicelli",
+    "label": "Şehriye",
+    "category": "Tahıl ve makarna",
+    "article": "Orzo"
+  },
+  {
+    "id": "wheat",
+    "label": "Buğday",
+    "category": "Tahıl ve makarna",
+    "article": "Wheat"
+  },
+  {
+    "id": "bread",
+    "label": "Ekmek",
+    "category": "Fırın",
+    "article": "Bread"
+  },
+  {
+    "id": "simit",
+    "label": "Simit",
+    "category": "Fırın",
+    "article": "Simit"
+  },
+  {
+    "id": "lavash",
+    "label": "Lavaş",
+    "category": "Fırın",
+    "article": "Lavash"
+  },
+  {
+    "id": "yufka",
+    "label": "Yufka",
+    "category": "Fırın",
+    "article": "Yufka"
+  },
+  {
+    "id": "walnut",
+    "label": "Ceviz",
+    "category": "Kuruyemiş",
+    "article": "Walnut"
+  },
+  {
+    "id": "almond",
+    "label": "Badem",
+    "category": "Kuruyemiş",
+    "article": "Almond"
+  },
+  {
+    "id": "hazelnut",
+    "label": "Fındık",
+    "category": "Kuruyemiş",
+    "article": "Hazelnut"
+  },
+  {
+    "id": "peanut",
+    "label": "Yer fıstığı",
+    "category": "Kuruyemiş",
+    "article": "Peanut"
+  },
+  {
+    "id": "pistachio",
+    "label": "Antep fıstığı",
+    "category": "Kuruyemiş",
+    "article": "Pistachio"
+  },
+  {
+    "id": "cashew",
+    "label": "Kaju",
+    "category": "Kuruyemiş",
+    "article": "Cashew"
+  },
+  {
+    "id": "pumpkin-seed",
+    "label": "Kabak çekirdeği",
+    "category": "Kuruyemiş",
+    "article": "Pumpkin seed"
+  },
+  {
+    "id": "sunflower-seed",
+    "label": "Ay çekirdeği",
+    "category": "Kuruyemiş",
+    "article": "Sunflower seed"
+  },
+  {
+    "id": "black-pepper",
+    "label": "Karabiber",
+    "category": "Baharat",
+    "article": "Black pepper"
+  },
+  {
+    "id": "cumin",
+    "label": "Kimyon",
+    "category": "Baharat",
+    "article": "Cumin"
+  },
+  {
+    "id": "cinnamon",
+    "label": "Tarçın",
+    "category": "Baharat",
+    "article": "Cinnamon"
+  },
+  {
+    "id": "paprika",
+    "label": "Toz kırmızı biber",
+    "category": "Baharat",
+    "article": "Paprika"
+  },
+  {
+    "id": "chili-flakes",
+    "label": "Pul biber",
+    "category": "Baharat",
+    "article": "Crushed red pepper"
+  },
+  {
+    "id": "salt",
+    "label": "Tuz",
+    "category": "Baharat",
+    "article": "Table salt"
+  },
+  {
+    "id": "turmeric",
+    "label": "Zerdeçal",
+    "category": "Baharat",
+    "article": "Turmeric"
+  },
+  {
+    "id": "sumac",
+    "label": "Sumak",
+    "category": "Baharat",
+    "article": "Sumac"
+  },
+  {
+    "id": "olive-oil",
+    "label": "Zeytinyağı",
+    "category": "Yağ ve sos",
+    "article": "Olive oil"
+  },
+  {
+    "id": "sunflower-oil",
+    "label": "Ayçiçek yağı",
+    "category": "Yağ ve sos",
+    "article": "Sunflower oil"
+  },
+  {
+    "id": "tomato-paste",
+    "label": "Domates salçası",
+    "category": "Yağ ve sos",
+    "article": "Tomato paste"
+  },
+  {
+    "id": "pepper-paste",
+    "label": "Biber salçası",
+    "category": "Yağ ve sos",
+    "article": "Biber salçası"
+  },
+  {
+    "id": "vinegar",
+    "label": "Sirke",
+    "category": "Yağ ve sos",
+    "article": "Vinegar"
+  },
+  {
+    "id": "olive",
+    "label": "Zeytin",
+    "category": "Kahvaltılık",
+    "article": "Olive"
+  },
+  {
+    "id": "honey",
+    "label": "Bal",
+    "category": "Kahvaltılık",
+    "article": "Honey"
+  },
+  {
+    "id": "jam",
+    "label": "Reçel",
+    "category": "Kahvaltılık",
+    "article": "Fruit preserves"
+  },
+  {
+    "id": "tahini",
+    "label": "Tahin",
+    "category": "Kahvaltılık",
+    "article": "Tahini"
+  },
+  {
+    "id": "molasses",
+    "label": "Pekmez",
+    "category": "Kahvaltılık",
+    "article": "Pekmez"
+  },
+  {
+    "id": "produce",
+    "label": "Diğer ürün",
+    "category": "Diğer",
+    "article": ""
+  }
+]

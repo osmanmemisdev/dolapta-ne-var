@@ -1,0 +1,1161 @@
+{
+  "apple": {
+    "src": "/images/food-apple.jpg",
+    "source": "existing local photo; see credits.md"
+  },
+  "banana": {
+    "src": "/images/food-banana.jpg",
+    "source": "existing local photo; see credits.md"
+  },
+  "avocado": {
+    "src": "/images/food-avocado.jpg",
+    "source": "existing local photo; see credits.md"
+  },
+  "strawberry": {
+    "src": "/images/strawberries.jpg",
+    "source": "existing local photo; see credits.md"
+  },
+  "lemon": {
+    "src": "/images/lemons.jpg",
+    "source": "existing local photo; see credits.md"
+  },
+  "pear": {
+    "src": "/images/catalog-pear.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pears.jpg",
+    "title": "Pears.jpg",
+    "author": "Keith Weller",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pears.jpg/330px-Pears.jpg"
+  },
+  "orange": {
+    "src": "/images/catalog-orange.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+    "title": "Oranges_-_whole-halved-segment.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oranges_-_whole-halved-segment.jpg/330px-Oranges_-_whole-halved-segment.jpg"
+  },
+  "mandarin": {
+    "src": "/images/catalog-mandarin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Citrus_reticulata_April_2013_Nordbaden.JPG",
+    "title": "Citrus_reticulata_April_2013_Nordbaden.JPG",
+    "author": "4028mdk09",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Citrus_reticulata_April_2013_Nordbaden.JPG/330px-Citrus_reticulata_April_2013_Nordbaden.JPG"
+  },
+  "grapefruit": {
+    "src": "/images/catalog-grapefruit.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grapefruits_-_whole-halved-segments.jpg",
+    "title": "Grapefruits_-_whole-halved-segments.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Grapefruits_-_whole-halved-segments.jpg/330px-Grapefruits_-_whole-halved-segments.jpg"
+  },
+  "quince": {
+    "src": "/images/catalog-quince-w52355333.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Quitten-0014.jpg",
+    "title": "File:Quitten-0014.jpg",
+    "author": "DKrieger",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Quitten-0014.jpg/330px-Quitten-0014.jpg"
+  },
+  "kiwi": {
+    "src": "/images/catalog-kiwi-w127294623.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_half_cut_kiwifruit_in_West_Bengal,_India.jpg",
+    "title": "File:A half cut kiwifruit in West Bengal, India.jpg",
+    "author": "Billjones94",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/A_half_cut_kiwifruit_in_West_Bengal%2C_India.jpg/330px-A_half_cut_kiwifruit_in_West_Bengal%2C_India.jpg"
+  },
+  "cherry": {
+    "src": "/images/catalog-cherry.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cherry_season_(48216568227).jpg",
+    "title": "Cherry_season_(48216568227).jpg",
+    "author": "spurekar",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Cherry_season_%2848216568227%29.jpg/330px-Cherry_season_%2848216568227%29.jpg"
+  },
+  "sour-cherry": {
+    "src": "/images/catalog-sour-cherry-w6364515.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Owoce_Wi%C5%9Bnia.jpg",
+    "title": "File:Owoce Wiśnia.jpg",
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Owoce_Wi%C5%9Bnia.jpg/330px-Owoce_Wi%C5%9Bnia.jpg"
+  },
+  "apricot": {
+    "src": "/images/catalog-apricot-w121041.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Apricots.jpg",
+    "title": "File:Apricots.jpg",
+    "author": "Fir0002",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Apricots.jpg/330px-Apricots.jpg"
+  },
+  "peach": {
+    "src": "/images/catalog-peach-w84578.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg",
+    "title": "File:Autumn Red peaches.jpg",
+    "author": "Jack Dykinga, USDA",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Autumn_Red_peaches.jpg/330px-Autumn_Red_peaches.jpg"
+  },
+  "nectarine": {
+    "src": "/images/catalog-nectarine-w1020931.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nectarines.jpg",
+    "title": "File:Nectarines.jpg",
+    "author": "J. Samuel Burner",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Nectarines.jpg/330px-Nectarines.jpg"
+  },
+  "plum": {
+    "src": "/images/catalog-plum.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Plums_African_Rose_-_whole,_halved_and_slice.jpg",
+    "title": "Plums_African_Rose_-_whole,_halved_and_slice.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Plums_African_Rose_-_whole%2C_halved_and_slice.jpg/330px-Plums_African_Rose_-_whole%2C_halved_and_slice.jpg"
+  },
+  "grape": {
+    "src": "/images/catalog-grape.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg",
+    "title": "Grapes,_Rostov-on-Don,_Russia.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Grapes%2C_Rostov-on-Don%2C_Russia.jpg/330px-Grapes%2C_Rostov-on-Don%2C_Russia.jpg"
+  },
+  "watermelon": {
+    "src": "/images/catalog-watermelon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+    "title": "Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+    "author": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg/330px-Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg"
+  },
+  "melon": {
+    "src": "/images/catalog-melon-w3592503.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Cantaloupe_Melon_cross_section.png",
+    "title": "File:Cantaloupe Melon cross section.png",
+    "author": "Sangfroid",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Cantaloupe_Melon_cross_section.png/330px-Cantaloupe_Melon_cross_section.png"
+  },
+  "fig": {
+    "src": "/images/catalog-fig-w151708677.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fig_cut_open.jpg",
+    "title": "File:Fig cut open.jpg",
+    "author": "FrogsLegs71",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fig_cut_open.jpg/330px-Fig_cut_open.jpg"
+  },
+  "pomegranate": {
+    "src": "/images/catalog-pomegranate.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg",
+    "title": "Pomegranate_Juice_(2019).jpg",
+    "author": "Augustus Binu : flickr",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pomegranate_Juice_%282019%29.jpg/330px-Pomegranate_Juice_%282019%29.jpg"
+  },
+  "mulberry": {
+    "src": "/images/catalog-mulberry-w117548325.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mulberries.jpg",
+    "title": "File:Mulberries.jpg",
+    "author": "Saankav",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Mulberries.jpg/330px-Mulberries.jpg"
+  },
+  "blackberry": {
+    "src": "/images/catalog-blackberry.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ripe,_ripening,_and_green_blackberries.jpg",
+    "title": "Ripe,_ripening,_and_green_blackberries.jpg",
+    "author": "Ragesoss",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ripe%2C_ripening%2C_and_green_blackberries.jpg/330px-Ripe%2C_ripening%2C_and_green_blackberries.jpg"
+  },
+  "raspberry": {
+    "src": "/images/catalog-raspberry.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg",
+    "title": "Raspberries_(Rubus_idaeus).jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Raspberries_%28Rubus_idaeus%29.jpg/330px-Raspberries_%28Rubus_idaeus%29.jpg"
+  },
+  "blueberry": {
+    "src": "/images/catalog-blueberry.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blueberries.jpg",
+    "title": "Blueberries.jpg",
+    "author": "The original Uploader was Oven Fresh at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Blueberries.jpg/330px-Blueberries.jpg"
+  },
+  "date": {
+    "src": "/images/catalog-date.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dates005.jpg",
+    "title": "Dates005.jpg",
+    "author": "Nepenthes",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Dates005.jpg/330px-Dates005.jpg"
+  },
+  "persimmon": {
+    "src": "/images/catalog-persimmon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fuyu_persimmon_fruits,_one_cut_open.jpg",
+    "title": "Fuyu_persimmon_fruits,_one_cut_open.jpg",
+    "author": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Fuyu_persimmon_fruits%2C_one_cut_open.jpg/330px-Fuyu_persimmon_fruits%2C_one_cut_open.jpg"
+  },
+  "pineapple": {
+    "src": "/images/catalog-pineapple.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
+    "title": "കൈതച്ചക്ക.jpg",
+    "author": "Suniltg at Malayalam Wikipedia",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg/330px-%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg"
+  },
+  "mango": {
+    "src": "/images/catalog-mango.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+    "title": "Mangos_-_single_and_halved.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mangos_-_single_and_halved.jpg/330px-Mangos_-_single_and_halved.jpg"
+  },
+  "coconut": {
+    "src": "/images/catalog-coconut-w114753360.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coconuts_-_single_and_cracked_open.jpg",
+    "title": "File:Coconuts - single and cracked open.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Coconuts_-_single_and_cracked_open.jpg/330px-Coconuts_-_single_and_cracked_open.jpg"
+  },
+  "tomato": {
+    "src": "/images/food-tomato.jpg",
+    "source": "existing local photo; see credits.md"
+  },
+  "carrot": {
+    "src": "/images/food-carrot.jpg",
+    "source": "existing local photo; see credits.md"
+  },
+  "cucumber": {
+    "src": "/images/food-cucumber.jpg",
+    "source": "existing local photo; see credits.md"
+  },
+  "potato": {
+    "src": "/images/food-potato.jpg",
+    "source": "existing local photo; see credits.md"
+  },
+  "spinach": {
+    "src": "/images/spinach.jpg",
+    "source": "existing local photo; see credits.md"
+  },
+  "onion": {
+    "src": "/images/catalog-onion.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
+    "title": "Mixed_onions.jpg",
+    "author": "Colin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mixed_onions.jpg/330px-Mixed_onions.jpg"
+  },
+  "garlic": {
+    "src": "/images/catalog-garlic-w129705892.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg",
+    "title": "File:Garlic bulbs and cloves.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Garlic_bulbs_and_cloves.jpg/330px-Garlic_bulbs_and_cloves.jpg"
+  },
+  "eggplant": {
+    "src": "/images/catalog-eggplant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG",
+    "title": "Solanum_melongena_24_08_2012_(1).JPG",
+    "author": "Joydeep",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Solanum_melongena_24_08_2012_%281%29.JPG/330px-Solanum_melongena_24_08_2012_%281%29.JPG"
+  },
+  "zucchini": {
+    "src": "/images/catalog-zucchini.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:CSA-Striped-Zucchini.jpg",
+    "title": "CSA-Striped-Zucchini.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/CSA-Striped-Zucchini.jpg/330px-CSA-Striped-Zucchini.jpg"
+  },
+  "red-pepper": {
+    "src": "/images/catalog-red-pepper.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Green-Yellow-Red-Pepper-2009.jpg",
+    "title": "Green-Yellow-Red-Pepper-2009.jpg",
+    "author": "Kham Tran - www.khamtran.com",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Green-Yellow-Red-Pepper-2009.jpg/330px-Green-Yellow-Red-Pepper-2009.jpg"
+  },
+  "green-pepper": {
+    "src": "/images/catalog-green-pepper-w19380712.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_pepper.jpg",
+    "title": "File:Green pepper.jpg",
+    "author": "Muna.R",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Green_pepper.jpg/330px-Green_pepper.jpg"
+  },
+  "broccoli": {
+    "src": "/images/catalog-broccoli-w1492016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sa_broccoli_florets.jpg",
+    "title": "File:Sa broccoli florets.jpg",
+    "author": "Sanjay Acharya",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Sa_broccoli_florets.jpg/330px-Sa_broccoli_florets.jpg"
+  },
+  "cauliflower": {
+    "src": "/images/catalog-cauliflower.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg",
+    "title": "Chou-fleur_02.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Chou-fleur_02.jpg/330px-Chou-fleur_02.jpg"
+  },
+  "cabbage": {
+    "src": "/images/catalog-cabbage-w26844.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cabbage.jpg",
+    "title": "File:Cabbage.jpg",
+    "author": "Bill Tarpenning",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Cabbage.jpg/330px-Cabbage.jpg"
+  },
+  "red-cabbage": {
+    "src": "/images/catalog-red-cabbage.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var_capitata_Rubyball.jpg",
+    "title": "Brassica_oleracea_var_capitata_Rubyball.jpg",
+    "author": "KENPEI",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Brassica_oleracea_var_capitata_Rubyball.jpg/330px-Brassica_oleracea_var_capitata_Rubyball.jpg"
+  },
+  "lettuce": {
+    "src": "/images/catalog-lettuce.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_in_SB.jpg",
+    "title": "Iceberg_lettuce_in_SB.jpg",
+    "author": "en:User:Geographer",
+    "license": "CC BY 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Iceberg_lettuce_in_SB.jpg/330px-Iceberg_lettuce_in_SB.jpg"
+  },
+  "leek": {
+    "src": "/images/catalog-leek-w141806646.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Leek_on_white_background_-_0947.jpg",
+    "title": "File:Leek on white background - 0947.jpg",
+    "author": "Amada44",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Leek_on_white_background_-_0947.jpg/330px-Leek_on_white_background_-_0947.jpg"
+  },
+  "celery": {
+    "src": "/images/catalog-celery.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:C%C3%A9leri-rave-fendu.jpg",
+    "title": "Céleri-rave-fendu.jpg",
+    "author": "DocteurCosmos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/C%C3%A9leri-rave-fendu.jpg/330px-C%C3%A9leri-rave-fendu.jpg"
+  },
+  "radish": {
+    "src": "/images/catalog-radish.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Radish_3371103037_4ab07db0bf_o.jpg",
+    "title": "Radish_3371103037_4ab07db0bf_o.jpg",
+    "author": "Self, en:User:Jengod",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Radish_3371103037_4ab07db0bf_o.jpg/330px-Radish_3371103037_4ab07db0bf_o.jpg"
+  },
+  "beetroot": {
+    "src": "/images/catalog-beetroot.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Detroitdarkredbeets.png",
+    "title": "Detroitdarkredbeets.png",
+    "author": "BriannaWalther",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Detroitdarkredbeets.png/330px-Detroitdarkredbeets.png"
+  },
+  "okra": {
+    "src": "/images/catalog-okra.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Okra_Aug_25_2012.JPG",
+    "title": "Hong_Kong_Okra_Aug_25_2012.JPG",
+    "author": "Earth100",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hong_Kong_Okra_Aug_25_2012.JPG/330px-Hong_Kong_Okra_Aug_25_2012.JPG"
+  },
+  "green-bean": {
+    "src": "/images/catalog-green-bean-w134660.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:CDC_greenbean.jpg",
+    "title": "File:CDC greenbean.jpg",
+    "author": "Unknown",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/CDC_greenbean.jpg"
+  },
+  "pea": {
+    "src": "/images/catalog-pea.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Doperwt_rijserwt_peulen_Pisum_sativum.jpg",
+    "title": "Doperwt_rijserwt_peulen_Pisum_sativum.jpg",
+    "author": "Rasbak",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Doperwt_rijserwt_peulen_Pisum_sativum.jpg/330px-Doperwt_rijserwt_peulen_Pisum_sativum.jpg"
+  },
+  "pumpkin": {
+    "src": "/images/catalog-pumpkin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg",
+    "title": "FrenchMarketPumpkinsB.jpg",
+    "author": "Infrogmation of New Orleans",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/FrenchMarketPumpkinsB.jpg/330px-FrenchMarketPumpkinsB.jpg"
+  },
+  "artichoke": {
+    "src": "/images/catalog-artichoke.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Artichoke_J1.jpg",
+    "title": "Artichoke_J1.jpg",
+    "author": "Jamain",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Artichoke_J1.jpg/330px-Artichoke_J1.jpg"
+  },
+  "asparagus": {
+    "src": "/images/catalog-asparagus-w18936907.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Asparagus-Bundle.jpg",
+    "title": "File:Asparagus-Bundle.jpg",
+    "author": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Asparagus-Bundle.jpg/330px-Asparagus-Bundle.jpg"
+  },
+  "mushroom": {
+    "src": "/images/catalog-mushroom.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ChampignonMushroom.jpg",
+    "title": "ChampignonMushroom.jpg",
+    "author": "chris_73",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/ChampignonMushroom.jpg/330px-ChampignonMushroom.jpg"
+  },
+  "sweet-potato": {
+    "src": "/images/catalog-sweet-potato.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_006.JPG",
+    "title": "Ipomoea_batatas_006.JPG",
+    "author": "Llez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Ipomoea_batatas_006.JPG/330px-Ipomoea_batatas_006.JPG"
+  },
+  "corn": {
+    "src": "/images/catalog-corn.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:VegCorn.jpg",
+    "title": "VegCorn.jpg",
+    "author": "The original Uploader was wstoakLL at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/VegCorn.jpg/330px-VegCorn.jpg"
+  },
+  "parsley": {
+    "src": "/images/catalog-parsley-w163376193.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fresh_Parsley_leaves.jpg",
+    "title": "File:Fresh Parsley leaves.jpg",
+    "author": "Halima Waziri",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Fresh_Parsley_leaves.jpg/330px-Fresh_Parsley_leaves.jpg"
+  },
+  "dill": {
+    "src": "/images/catalog-dill-w7285880.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dill.jpg",
+    "title": "File:Dill.jpg",
+    "author": "Nikolaos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Dill.jpg/330px-Dill.jpg"
+  },
+  "mint": {
+    "src": "/images/catalog-mint-w102444457.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mint_leaves_(Mentha_spicata).jpg",
+    "title": "File:Mint leaves (Mentha spicata).jpg",
+    "author": "Commonists",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Mint_leaves_%28Mentha_spicata%29.jpg/330px-Mint_leaves_%28Mentha_spicata%29.jpg"
+  },
+  "basil": {
+    "src": "/images/catalog-basil.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_8zz.jpg",
+    "title": "Ocimum_basilicum_8zz.jpg",
+    "author": "Photo by David J. Stang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ocimum_basilicum_8zz.jpg/330px-Ocimum_basilicum_8zz.jpg"
+  },
+  "coriander": {
+    "src": "/images/catalog-coriander-w17870796.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_scene_of_Coriander_leaves.JPG",
+    "title": "File:A scene of Coriander leaves.JPG",
+    "author": "Thamizhpparithi Maari",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/A_scene_of_Coriander_leaves.JPG/330px-A_scene_of_Coriander_leaves.JPG"
+  },
+  "arugula": {
+    "src": "/images/catalog-arugula-w147450.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arugula.jpg",
+    "title": "File:Arugula.jpg",
+    "author": "Photo by Eric Bear Albrecht",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Arugula.jpg/330px-Arugula.jpg"
+  },
+  "cress": {
+    "src": "/images/catalog-cress.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lepidium_sativum_2019-05-04_2820.jpg",
+    "title": "Lepidium_sativum_2019-05-04_2820.jpg",
+    "author": "Salicyna",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lepidium_sativum_2019-05-04_2820.jpg/330px-Lepidium_sativum_2019-05-04_2820.jpg"
+  },
+  "chard": {
+    "src": "/images/catalog-chard.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chard_(Beta_vulgaris_var_cicla).jpg",
+    "title": "Chard_(Beta_vulgaris_var_cicla).jpg",
+    "author": "Neelix at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Chard_%28Beta_vulgaris_var_cicla%29.jpg/330px-Chard_%28Beta_vulgaris_var_cicla%29.jpg"
+  },
+  "spring-onion": {
+    "src": "/images/catalog-spring-onion.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:CSA-Red-Spring-Onions.jpg",
+    "title": "CSA-Red-Spring-Onions.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/CSA-Red-Spring-Onions.jpg/330px-CSA-Red-Spring-Onions.jpg"
+  },
+  "milk": {
+    "src": "/images/milk.jpg",
+    "source": "existing local photo; see credits.md"
+  },
+  "yogurt": {
+    "src": "/images/catalog-yogurt.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Joghurt.jpg",
+    "title": "Joghurt.jpg",
+    "author": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Joghurt.jpg/330px-Joghurt.jpg"
+  },
+  "white-cheese": {
+    "src": "/images/catalog-white-cheese.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:White_cheese_from_Turkey.jpg",
+    "title": "White_cheese_from_Turkey.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/White_cheese_from_Turkey.jpg/330px-White_cheese_from_Turkey.jpg"
+  },
+  "kashar": {
+    "src": "/images/catalog-kashar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaschkawal_Kashkaval_%D0%BA%D0%B0%D1%88%D0%BA%D0%B0%D0%B2%D0%B0%D0%BB_Balkank%C3%A4se_Sofia_IMG_7649.JPG",
+    "title": "Kaschkawal_Kashkaval_кашкавал_Balkankäse_Sofia_IMG_7649.JPG",
+    "author": "Apostoloff",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kaschkawal_Kashkaval_%D0%BA%D0%B0%D1%88%D0%BA%D0%B0%D0%B2%D0%B0%D0%BB_Balkank%C3%A4se_Sofia_IMG_7649.JPG/330px-Kaschkawal_Kashkaval_%D0%BA%D0%B0%D1%88%D0%BA%D0%B0%D0%B2%D0%B0%D0%BB_Balkank%C3%A4se_Sofia_IMG_7649.JPG"
+  },
+  "curd": {
+    "src": "/images/catalog-curd-w128897653.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ricotta_fresca.jpg",
+    "title": "File:Ricotta fresca.jpg",
+    "author": "it:Lasagnolo9",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ricotta_fresca.jpg/330px-Ricotta_fresca.jpg"
+  },
+  "butter": {
+    "src": "/images/catalog-butter.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_(cropped).JPG",
+    "title": "Švédský_koláč_naruby_904_(cropped).JPG",
+    "author": "Matěj Baťha",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_%28cropped%29.JPG/330px-%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_%28cropped%29.JPG"
+  },
+  "cream": {
+    "src": "/images/catalog-cream.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:01_Mmm..._Apple_Crisp_with_Whipped_Cream.jpg",
+    "title": "01_Mmm..._Apple_Crisp_with_Whipped_Cream.jpg",
+    "author": "jeffreyw",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/01_Mmm..._Apple_Crisp_with_Whipped_Cream.jpg/330px-01_Mmm..._Apple_Crisp_with_Whipped_Cream.jpg"
+  },
+  "kefir": {
+    "src": "/images/catalog-kefir.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kefir_in_a_glass.JPG",
+    "title": "Kefir_in_a_glass.JPG",
+    "author": "Quijote at Russian Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kefir_in_a_glass.JPG/330px-Kefir_in_a_glass.JPG"
+  },
+  "ayran": {
+    "src": "/images/catalog-ayran.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fresh_ayran.jpg",
+    "title": "Fresh_ayran.jpg",
+    "author": "Mavigogun",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Fresh_ayran.jpg/330px-Fresh_ayran.jpg"
+  },
+  "egg": {
+    "src": "/images/catalog-egg-w36734840.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:6-Pack-Chicken-Eggs.jpg",
+    "title": "File:6-Pack-Chicken-Eggs.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/6-Pack-Chicken-Eggs.jpg/330px-6-Pack-Chicken-Eggs.jpg"
+  },
+  "quail-egg": {
+    "src": "/images/catalog-quail-egg-w2974993.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Quail_eggs.jpg",
+    "title": "File:Quail eggs.jpg",
+    "author": "Nehrams2020 at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Quail_eggs.jpg/330px-Quail_eggs.jpg"
+  },
+  "beef": {
+    "src": "/images/catalog-beef.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Standing-rib-roast.jpg",
+    "title": "Standing-rib-roast.jpg",
+    "author": "Michael C. Berch, aka MCB at en.wikipedia",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Standing-rib-roast.jpg/330px-Standing-rib-roast.jpg"
+  },
+  "mince": {
+    "src": "/images/catalog-mince.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hackfleisch-1.jpg",
+    "title": "Hackfleisch-1.jpg",
+    "author": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hackfleisch-1.jpg/330px-Hackfleisch-1.jpg"
+  },
+  "lamb": {
+    "src": "/images/catalog-lamb.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamb_meat_(1).jpg",
+    "title": "Lamb_meat_(1).jpg",
+    "author": "I would appreciate being notified if you use my work outside Wikimedia.\nDo not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms.\n\nMore of my work can be found in my personal gallery.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lamb_meat_%281%29.jpg/330px-Lamb_meat_%281%29.jpg"
+  },
+  "chicken": {
+    "src": "/images/catalog-chicken-w68856579.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_marination.jpg",
+    "title": "File:Chicken marination.jpg",
+    "author": "Amin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chicken_marination.jpg/330px-Chicken_marination.jpg"
+  },
+  "turkey": {
+    "src": "/images/catalog-turkey-w166386019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:TurkeyWings.jpg",
+    "title": "File:TurkeyWings.jpg",
+    "author": "עמית אבידן",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/TurkeyWings.jpg/330px-TurkeyWings.jpg"
+  },
+  "salmon": {
+    "src": "/images/catalog-salmon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sashimi_-_Maguro_Restaurant,_Bangna,_Bangkok_(44856596864).jpg",
+    "title": "Sashimi_-_Maguro_Restaurant,_Bangna,_Bangkok_(44856596864).jpg",
+    "author": "Vee Satayamas from Bangkok, Thailand",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Sashimi_-_Maguro_Restaurant%2C_Bangna%2C_Bangkok_%2844856596864%29.jpg/330px-Sashimi_-_Maguro_Restaurant%2C_Bangna%2C_Bangkok_%2844856596864%29.jpg"
+  },
+  "anchovy": {
+    "src": "/images/catalog-anchovy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ansjovis.jpg",
+    "title": "Ansjovis.jpg",
+    "author": "Jschop",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ansjovis.jpg/330px-Ansjovis.jpg"
+  },
+  "sea-bass": {
+    "src": "/images/catalog-sea-bass-w29397993.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dicentrarchus_labrax01.jpg",
+    "title": "File:Dicentrarchus labrax01.jpg",
+    "author": "This illustration was made by Citron\nYou must credit this : Citron / CC-BY-SA-3.0",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Dicentrarchus_labrax01.jpg/330px-Dicentrarchus_labrax01.jpg"
+  },
+  "sea-bream": {
+    "src": "/images/catalog-sea-bream-w11953413.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Bronzini_eataly.png",
+    "title": "File:Bronzini eataly.png",
+    "author": "Tduk Alex Lozupone",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Bronzini_eataly.png/330px-Bronzini_eataly.png"
+  },
+  "tuna": {
+    "src": "/images/catalog-tuna-w130163105.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pirkka_Sweet_Chili_canned_tuna.jpg",
+    "title": "File:Pirkka Sweet Chili canned tuna.jpg",
+    "author": "JIP",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Pirkka_Sweet_Chili_canned_tuna.jpg/330px-Pirkka_Sweet_Chili_canned_tuna.jpg"
+  },
+  "shrimp": {
+    "src": "/images/catalog-shrimp-w36800370.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Split_raw_shrimp.jpg",
+    "title": "File:Split raw shrimp.jpg",
+    "author": "Ursula Le Guin from Germany",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Split_raw_shrimp.jpg/330px-Split_raw_shrimp.jpg"
+  },
+  "red-lentil": {
+    "src": "/images/catalog-red-lentil-w63645635.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Split_Red_Lentil.jpg",
+    "title": "File:Split Red Lentil.jpg",
+    "author": "Sanjay Acharya",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Split_Red_Lentil.jpg/330px-Split_Red_Lentil.jpg"
+  },
+  "green-lentil": {
+    "src": "/images/catalog-green-lentil-w22609943.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_lentils.jpg",
+    "title": "File:Green lentils.jpg",
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Green_lentils.jpg/330px-Green_lentils.jpg"
+  },
+  "chickpea": {
+    "src": "/images/catalog-chickpea-w110778.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chickpea.jpg",
+    "title": "File:Chickpea.jpg",
+    "author": "Unknown",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Chickpea.jpg/330px-Chickpea.jpg"
+  },
+  "white-bean": {
+    "src": "/images/catalog-white-bean.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Phaseolus_vulgaris_white_beans,_witte_boon.jpg",
+    "title": "Phaseolus_vulgaris_white_beans,_witte_boon.jpg",
+    "author": "Rasbak",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Phaseolus_vulgaris_white_beans%2C_witte_boon.jpg/330px-Phaseolus_vulgaris_white_beans%2C_witte_boon.jpg"
+  },
+  "kidney-bean": {
+    "src": "/images/catalog-kidney-bean.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roman_beans.jpg",
+    "title": "Roman_beans.jpg",
+    "author": "Bean appreciator",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Roman_beans.jpg/330px-Roman_beans.jpg"
+  },
+  "black-eyed-pea": {
+    "src": "/images/catalog-black-eyed-pea.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Black-eyed_peas_close_up.jpg",
+    "title": "Black-eyed_peas_close_up.jpg",
+    "author": "Jud McCranie",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Black-eyed_peas_close_up.jpg/330px-Black-eyed_peas_close_up.jpg"
+  },
+  "rice": {
+    "src": "/images/catalog-rice-w61564550.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Rice_Grains_.png",
+    "title": "File:Rice Grains .png",
+    "author": "Hpannu7",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Rice_Grains_.png/330px-Rice_Grains_.png"
+  },
+  "bulgur": {
+    "src": "/images/catalog-bulgur.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bulgur.jpg",
+    "title": "Bulgur.jpg",
+    "author": "Myself",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Bulgur.jpg/330px-Bulgur.jpg"
+  },
+  "oat": {
+    "src": "/images/catalog-oat.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolled_oats.jpg",
+    "title": "Rolled_oats.jpg",
+    "author": "en:user:Hankwang",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Rolled_oats.jpg/330px-Rolled_oats.jpg"
+  },
+  "pasta": {
+    "src": "/images/catalog-pasta.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg",
+    "title": "(Pasta)_by_David_Adam_Kess_(pic.2).jpg",
+    "author": "David Adam Kess",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg/330px-%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg"
+  },
+  "flour": {
+    "src": "/images/catalog-flour.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Soy_powder.jpg",
+    "title": "Soy_powder.jpg",
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Soy_powder.jpg/330px-Soy_powder.jpg"
+  },
+  "semolina": {
+    "src": "/images/catalog-semolina.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sa_semolina_far.jpg",
+    "title": "Sa_semolina_far.jpg",
+    "author": "Sanjay ach",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sa_semolina_far.jpg/330px-Sa_semolina_far.jpg"
+  },
+  "vermicelli": {
+    "src": "/images/catalog-vermicelli.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Orzo.jpg",
+    "title": "Orzo.jpg",
+    "author": "Fazal Majid",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Orzo.jpg/330px-Orzo.jpg"
+  },
+  "wheat": {
+    "src": "/images/catalog-wheat-w25003881.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wheat_grain.jpg",
+    "title": "File:Wheat grain.jpg",
+    "author": "Denis Bastianelli, CIRAD",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Wheat_grain.jpg/330px-Wheat_grain.jpg"
+  },
+  "bread": {
+    "src": "/images/sourdough.jpg",
+    "source": "existing local photo; see credits.md"
+  },
+  "simit": {
+    "src": "/images/catalog-simit.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Simit-2x.JPG",
+    "title": "Simit-2x.JPG",
+    "author": "Unknown",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Simit-2x.JPG/330px-Simit-2x.JPG"
+  },
+  "lavash": {
+    "src": "/images/catalog-lavash.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pan_armenio_en_el_mercado_de_Yerevan.JPG",
+    "title": "Pan_armenio_en_el_mercado_de_Yerevan.JPG",
+    "author": "Wiquijote",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Pan_armenio_en_el_mercado_de_Yerevan.JPG/330px-Pan_armenio_en_el_mercado_de_Yerevan.JPG"
+  },
+  "yufka": {
+    "src": "/images/catalog-yufka.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yufka.JPG",
+    "title": "Yufka.JPG",
+    "author": "Maderibeyza",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Yufka.JPG/330px-Yufka.JPG"
+  },
+  "walnut": {
+    "src": "/images/catalog-walnut.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Walnuts_-_whole_and_open_with_halved_kernel.jpg",
+    "title": "Walnuts_-_whole_and_open_with_halved_kernel.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Walnuts_-_whole_and_open_with_halved_kernel.jpg/330px-Walnuts_-_whole_and_open_with_halved_kernel.jpg"
+  },
+  "almond": {
+    "src": "/images/catalog-almond.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg",
+    "title": "Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg/330px-Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg"
+  },
+  "hazelnut": {
+    "src": "/images/catalog-hazelnut.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hazelnuts_(Corylus_avellana)_-_whole_with_kernels_(cropped2).jpg",
+    "title": "Hazelnuts_(Corylus_avellana)_-_whole_with_kernels_(cropped2).jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hazelnuts_%28Corylus_avellana%29_-_whole_with_kernels_%28cropped2%29.jpg/330px-Hazelnuts_%28Corylus_avellana%29_-_whole_with_kernels_%28cropped2%29.jpg"
+  },
+  "peanut": {
+    "src": "/images/catalog-peanut-w100537017.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Peanuts_(Arachis_hypogaea)_-_in_shell,_shell_cracked_open,_shelled,_peeled.jpg",
+    "title": "File:Peanuts (Arachis hypogaea) - in shell, shell cracked open, shelled, peeled.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Peanuts_%28Arachis_hypogaea%29_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_peeled.jpg/330px-Peanuts_%28Arachis_hypogaea%29_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_peeled.jpg"
+  },
+  "pistachio": {
+    "src": "/images/catalog-pistachio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pistachio_vera.jpg",
+    "title": "Pistachio_vera.jpg",
+    "author": "THOR",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Pistachio_vera.jpg/330px-Pistachio_vera.jpg"
+  },
+  "cashew": {
+    "src": "/images/catalog-cashew-w150991832.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cashew_nuts_with_skin.jpg",
+    "title": "File:Cashew nuts with skin.jpg",
+    "author": "Fumikas Sagisavas",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cashew_nuts_with_skin.jpg/330px-Cashew_nuts_with_skin.jpg"
+  },
+  "pumpkin-seed": {
+    "src": "/images/catalog-pumpkin-seed.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pepita_de_calabaza.jpg",
+    "title": "Pepita_de_calabaza.jpg",
+    "author": "Dmitry Makeev",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pepita_de_calabaza.jpg/330px-Pepita_de_calabaza.jpg"
+  },
+  "sunflower-seed": {
+    "src": "/images/catalog-sunflower-seed.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunflower_Seeds_Kaldari.jpg",
+    "title": "Sunflower_Seeds_Kaldari.jpg",
+    "author": "Kaldari",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Sunflower_Seeds_Kaldari.jpg/330px-Sunflower_Seeds_Kaldari.jpg"
+  },
+  "black-pepper": {
+    "src": "/images/catalog-black-pepper-w74749871.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Pepper.jpg",
+    "title": "File:Black Pepper.jpg",
+    "author": "Prosthetic Head",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Black_Pepper.jpg/330px-Black_Pepper.jpg"
+  },
+  "cumin": {
+    "src": "/images/catalog-cumin-w1605537.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sa_cumin.jpg",
+    "title": "File:Sa cumin.jpg",
+    "author": "Sanjay Acharya",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Sa_cumin.jpg/330px-Sa_cumin.jpg"
+  },
+  "cinnamon": {
+    "src": "/images/catalog-cinnamon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_spices.jpg",
+    "title": "Cinnamomum_verum_spices.jpg",
+    "author": "Simon A. Eugster",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Cinnamomum_verum_spices.jpg/330px-Cinnamomum_verum_spices.jpg"
+  },
+  "paprika": {
+    "src": "/images/catalog-paprika.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Piment%C3%B3n_Tap_de_Cort%C3%AD_(cropped).jpg",
+    "title": "Pimentón_Tap_de_Cortí_(cropped).jpg",
+    "author": "Marcosgarrido88",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Piment%C3%B3n_Tap_de_Cort%C3%AD_%28cropped%29.jpg"
+  },
+  "chili-flakes": {
+    "src": "/images/catalog-chili-flakes.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2014_Dried_chilli_flakes.jpg",
+    "title": "2014_Dried_chilli_flakes.jpg",
+    "author": "Takeaway",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2014_Dried_chilli_flakes.jpg/330px-2014_Dried_chilli_flakes.jpg"
+  },
+  "salt": {
+    "src": "/images/catalog-salt.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rock_salt_(halitite)_(Billianwala_Salt_Member,_Salt_Range_Formation,_Ediacaran_to_Lower_Cambrian;_Khewra_Salt_Mine,_Salt_Range,_Pakistan)_14.jpg",
+    "title": "Rock_salt_(halitite)_(Billianwala_Salt_Member,_Salt_Range_Formation,_Ediacaran_to_Lower_Cambrian;_Khewra_Salt_Mine,_Salt_Range,_Pakistan)_14.jpg",
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Rock_salt_%28halitite%29_%28Billianwala_Salt_Member%2C_Salt_Range_Formation%2C_Ediacaran_to_Lower_Cambrian%3B_Khewra_Salt_Mine%2C_Salt_Range%2C_Pakistan%29_14.jpg/330px-Rock_salt_%28halitite%29_%28Billianwala_Salt_Member%2C_Salt_Range_Formation%2C_Ediacaran_to_Lower_Cambrian%3B_Khewra_Salt_Mine%2C_Salt_Range%2C_Pakistan%29_14.jpg"
+  },
+  "turmeric": {
+    "src": "/images/catalog-turmeric-w1880871.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Turmeric-powder.jpg",
+    "title": "File:Turmeric-powder.jpg",
+    "author": "Sanjay Acharya",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Turmeric-powder.jpg/330px-Turmeric-powder.jpg"
+  },
+  "sumac": {
+    "src": "/images/catalog-sumac-w1573693.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sumac.jpg",
+    "title": "File:Sumac.jpg",
+    "author": "User:Webaware",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Sumac.jpg/330px-Sumac.jpg"
+  },
+  "olive-oil": {
+    "src": "/images/catalog-olive-oil.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Oliven_V1.jpg",
+    "title": "Oliven_V1.jpg",
+    "author": "Poyraz 72",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Oliven_V1.jpg/330px-Oliven_V1.jpg"
+  },
+  "sunflower-oil": {
+    "src": "/images/catalog-sunflower-oil.png",
+    "source": "https://commons.wikimedia.org/wiki/File:OleicSunflowerOil.png",
+    "title": "OleicSunflowerOil.png",
+    "author": "Itineranttrader",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/OleicSunflowerOil.png/330px-OleicSunflowerOil.png"
+  },
+  "tomato-paste": {
+    "src": "/images/catalog-tomato-paste.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato_paste_on_spoon.jpg",
+    "title": "Tomato_paste_on_spoon.jpg",
+    "author": "SKopp",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Tomato_paste_on_spoon.jpg/330px-Tomato_paste_on_spoon.jpg"
+  },
+  "pepper-paste": {
+    "src": "/images/catalog-pepper-paste.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Biber_sal%C3%A7as%C4%B1.jpg",
+    "title": "Biber_salçası.jpg",
+    "author": "Off-shell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Biber_sal%C3%A7as%C4%B1.jpg/330px-Biber_sal%C3%A7as%C4%B1.jpg"
+  },
+  "vinegar": {
+    "src": "/images/catalog-vinegar-w3802787.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Raisinvinegar.jpg",
+    "title": "File:Raisinvinegar.jpg",
+    "author": "Badagnani",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Raisinvinegar.jpg/330px-Raisinvinegar.jpg"
+  },
+  "olive": {
+    "src": "/images/catalog-olive-w62751752.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Olives_in_cup.jpg",
+    "title": "File:Olives in cup.jpg",
+    "author": "Amin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Olives_in_cup.jpg/330px-Olives_in_cup.jpg"
+  },
+  "honey": {
+    "src": "/images/catalog-honey.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+    "title": "Runny_hunny.jpg",
+    "author": "Scott Bauer, USDA ARS",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Runny_hunny.jpg/330px-Runny_hunny.jpg"
+  },
+  "jam": {
+    "src": "/images/catalog-jam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fruits_jam_variants.jpg",
+    "title": "Fruits_jam_variants.jpg",
+    "author": "毒島みるく",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Fruits_jam_variants.jpg/330px-Fruits_jam_variants.jpg"
+  },
+  "tahini": {
+    "src": "/images/catalog-tahini.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tahina.JPG",
+    "title": "Tahina.JPG",
+    "author": "Gilabrand",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Tahina.JPG/330px-Tahina.JPG"
+  },
+  "molasses": {
+    "src": "/images/catalog-molasses-w18199016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pekmez.jpg",
+    "title": "File:Pekmez.jpg",
+    "author": "Martin Henke",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Pekmez.jpg/330px-Pekmez.jpg"
+  },
+  "produce": {
+    "src": "/images/produce-counter.jpg",
+    "source": "existing local photo; see credits.md"
+  }
+}

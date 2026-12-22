@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "Dolapta Ne Var?",
+  "short_name": "Dolapta",
+  "description": "Dolabındakileri değerlendir, sana uygun tarifleri keşfet ve gıda israfını azalt.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f5ef",
+  "theme_color": "#304735",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

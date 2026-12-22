@@ -1,0 +1,56 @@
+# Dolapta Ne Var?
+
+Dolabındaki ürünleri takip et, elindeki malzemelerle yemek keşfet ve haftalık menünü oluştur.
+
+[Android demo APK indir](https://github.com/osmanmemisdev/dolapta-ne-var/releases/latest) · [Sürüm notları](CHANGELOG.md)
+
+<img src="docs/screenshots/calendar.png" width="280" alt="Türkçe tarih seçici" /> <img src="docs/screenshots/recipes.png" width="280" alt="Dünya mutfağı tarifleri" />
+
+## Özellikler
+
+- 135 hazır yiyecek, 15 kategori; miktar, saklama yeri ve tüketim tarihi.
+- 195 ülkeden toplam 213 tarif; dünya seçkisinde 170 gerçek fotoğraf. Doğrulanamayan 27 görsel yerine sade simge kullanılır.
+- Yeni başlayanlar için açıklamalı adımlar; deneyimliler için kısa anlatım.
+- Porsiyon ayarı, adım sayaçları, favoriler ve eksikleri alışveriş listesine ekleme.
+- Haftalık yemek planı ve temaya uygun Türkçe takvim.
+- Hesapsız, cihazda kayıt ve çevrimdışı kullanım.
+
+## Android'de deneme
+
+Releases bölümünden APK'yı telefonuna indirip aç. Mevcut aynı imzalı demoyu kaldırmadan üzerine güncelle. Uygulamayı kaldırmak veya verilerini temizlemek yerel kayıtları siler.
+
+Android 8 ve üzeri desteklenir. Demo geliştirme anahtarıyla imzalanmıştır; mağaza sürümü değildir. Fiziksel telefon uyumluluğu cihaz bazında kontrol edilmelidir.
+
+## Geliştirme
+
+React, TypeScript, Vite ve Capacitor kullanılır. Güncel Node.js ve npm gerekir.
+
+```sh
+npm ci
+npm run dev
+```
+
+```sh
+npm run build
+npm run preview
+```
+
+Android Studio ve Android SDK kurulu ortamda:
+
+```sh
+npm run android:sync
+cd android
+./gradlew assembleDemo
+```
+
+Windows'ta `gradlew.bat assembleDemo` kullanılır. APK `android/app/build/outputs/apk/demo/app-demo.apk` altında oluşur. Yerel SDK yolu `android/local.properties` dosyasında tutulur ve repoya eklenmez. Kendi derlemen farklı anahtarla imzalanırsa dağıtılan demonun üzerine kurulamabilir.
+
+## Doğrulama ve veri
+
+0.6.0 üretim derlemesi, dört ekran genişliğinde takvim/form/plan akışları, 12 web güvenlik senaryosu ve statik APK kontrolleri geçti. Bağımlılık taramasında bilinen açık bulunmadı. Android emülatörünün sistem arayüzü yanıt vermedi ve temiz açılışı çevrimdışı kaldı; bu sürümün Android çalışma testi tamamlanamadı. Fiziksel telefon testi henüz yapılmadı. Sonuçlar Releases içindeki `verification.json` dosyasında bulunur.
+
+Hesap, veritabanı, uzak API ve Android internet izni yoktur. Ürünler, listeler ve tercihler cihazda tutulur. Tarifler ev mutfağı yorumlarıdır; yaklaşık süreler ve ön hazırlıklar tariflerde belirtilir.
+
+## Lisanslar
+
+Kaynak kodunun hakları [LICENSE](LICENSE) dosyasındadır. Üçüncü taraf fotoğrafçıları ve medya lisansları [ATTRIBUTIONS.md](ATTRIBUTIONS.md) ve [görsel kaynakçasında](public/images/credits.md) korunur. Görsellerin kendi lisansları geçerlidir.

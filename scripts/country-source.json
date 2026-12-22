@@ -1,0 +1,977 @@
+[
+  {
+    "code": "DZ",
+    "name": "Cezayir",
+    "region": "Afrika"
+  },
+  {
+    "code": "AO",
+    "name": "Angola",
+    "region": "Afrika"
+  },
+  {
+    "code": "BJ",
+    "name": "Benin",
+    "region": "Afrika"
+  },
+  {
+    "code": "BW",
+    "name": "Botsvana",
+    "region": "Afrika"
+  },
+  {
+    "code": "BF",
+    "name": "Burkina Faso",
+    "region": "Afrika"
+  },
+  {
+    "code": "BI",
+    "name": "Burundi",
+    "region": "Afrika"
+  },
+  {
+    "code": "CV",
+    "name": "Cabo Verde",
+    "region": "Afrika"
+  },
+  {
+    "code": "CM",
+    "name": "Kamerun",
+    "region": "Afrika"
+  },
+  {
+    "code": "CF",
+    "name": "Orta Afrika Cumhuriyeti",
+    "region": "Afrika"
+  },
+  {
+    "code": "TD",
+    "name": "Çad",
+    "region": "Afrika"
+  },
+  {
+    "code": "KM",
+    "name": "Komorlar",
+    "region": "Afrika"
+  },
+  {
+    "code": "CG",
+    "name": "Kongo Cumhuriyeti",
+    "region": "Afrika"
+  },
+  {
+    "code": "CD",
+    "name": "Demokratik Kongo Cumhuriyeti",
+    "region": "Afrika"
+  },
+  {
+    "code": "CI",
+    "name": "Fildişi Sahili",
+    "region": "Afrika"
+  },
+  {
+    "code": "DJ",
+    "name": "Cibuti",
+    "region": "Afrika"
+  },
+  {
+    "code": "EG",
+    "name": "Mısır",
+    "region": "Afrika"
+  },
+  {
+    "code": "GQ",
+    "name": "Ekvator Ginesi",
+    "region": "Afrika"
+  },
+  {
+    "code": "ER",
+    "name": "Eritre",
+    "region": "Afrika"
+  },
+  {
+    "code": "SZ",
+    "name": "Esvatini",
+    "region": "Afrika"
+  },
+  {
+    "code": "ET",
+    "name": "Etiyopya",
+    "region": "Afrika"
+  },
+  {
+    "code": "GA",
+    "name": "Gabon",
+    "region": "Afrika"
+  },
+  {
+    "code": "GM",
+    "name": "Gambiya",
+    "region": "Afrika"
+  },
+  {
+    "code": "GH",
+    "name": "Gana",
+    "region": "Afrika"
+  },
+  {
+    "code": "GN",
+    "name": "Gine",
+    "region": "Afrika"
+  },
+  {
+    "code": "GW",
+    "name": "Gine-Bissau",
+    "region": "Afrika"
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "region": "Afrika"
+  },
+  {
+    "code": "LS",
+    "name": "Lesotho",
+    "region": "Afrika"
+  },
+  {
+    "code": "LR",
+    "name": "Liberya",
+    "region": "Afrika"
+  },
+  {
+    "code": "LY",
+    "name": "Libya",
+    "region": "Afrika"
+  },
+  {
+    "code": "MG",
+    "name": "Madagaskar",
+    "region": "Afrika"
+  },
+  {
+    "code": "MW",
+    "name": "Malavi",
+    "region": "Afrika"
+  },
+  {
+    "code": "ML",
+    "name": "Mali",
+    "region": "Afrika"
+  },
+  {
+    "code": "MR",
+    "name": "Moritanya",
+    "region": "Afrika"
+  },
+  {
+    "code": "MU",
+    "name": "Mauritius",
+    "region": "Afrika"
+  },
+  {
+    "code": "MA",
+    "name": "Fas",
+    "region": "Afrika"
+  },
+  {
+    "code": "MZ",
+    "name": "Mozambik",
+    "region": "Afrika"
+  },
+  {
+    "code": "NA",
+    "name": "Namibya",
+    "region": "Afrika"
+  },
+  {
+    "code": "NE",
+    "name": "Nijer",
+    "region": "Afrika"
+  },
+  {
+    "code": "NG",
+    "name": "Nijerya",
+    "region": "Afrika"
+  },
+  {
+    "code": "RW",
+    "name": "Ruanda",
+    "region": "Afrika"
+  },
+  {
+    "code": "ST",
+    "name": "São Tomé ve Príncipe",
+    "region": "Afrika"
+  },
+  {
+    "code": "SN",
+    "name": "Senegal",
+    "region": "Afrika"
+  },
+  {
+    "code": "SC",
+    "name": "Seyşeller",
+    "region": "Afrika"
+  },
+  {
+    "code": "SL",
+    "name": "Sierra Leone",
+    "region": "Afrika"
+  },
+  {
+    "code": "SO",
+    "name": "Somali",
+    "region": "Afrika"
+  },
+  {
+    "code": "ZA",
+    "name": "Güney Afrika",
+    "region": "Afrika"
+  },
+  {
+    "code": "SS",
+    "name": "Güney Sudan",
+    "region": "Afrika"
+  },
+  {
+    "code": "SD",
+    "name": "Sudan",
+    "region": "Afrika"
+  },
+  {
+    "code": "TZ",
+    "name": "Tanzanya",
+    "region": "Afrika"
+  },
+  {
+    "code": "TG",
+    "name": "Togo",
+    "region": "Afrika"
+  },
+  {
+    "code": "TN",
+    "name": "Tunus",
+    "region": "Afrika"
+  },
+  {
+    "code": "UG",
+    "name": "Uganda",
+    "region": "Afrika"
+  },
+  {
+    "code": "ZM",
+    "name": "Zambiya",
+    "region": "Afrika"
+  },
+  {
+    "code": "ZW",
+    "name": "Zimbabve",
+    "region": "Afrika"
+  },
+  {
+    "code": "AF",
+    "name": "Afganistan",
+    "region": "Asya"
+  },
+  {
+    "code": "AM",
+    "name": "Ermenistan",
+    "region": "Asya"
+  },
+  {
+    "code": "AZ",
+    "name": "Azerbaycan",
+    "region": "Asya"
+  },
+  {
+    "code": "BH",
+    "name": "Bahreyn",
+    "region": "Asya"
+  },
+  {
+    "code": "BD",
+    "name": "Bangladeş",
+    "region": "Asya"
+  },
+  {
+    "code": "BT",
+    "name": "Bhutan",
+    "region": "Asya"
+  },
+  {
+    "code": "BN",
+    "name": "Brunei",
+    "region": "Asya"
+  },
+  {
+    "code": "KH",
+    "name": "Kamboçya",
+    "region": "Asya"
+  },
+  {
+    "code": "CN",
+    "name": "Çin",
+    "region": "Asya"
+  },
+  {
+    "code": "CY",
+    "name": "Kıbrıs",
+    "region": "Asya"
+  },
+  {
+    "code": "GE",
+    "name": "Gürcistan",
+    "region": "Asya"
+  },
+  {
+    "code": "IN",
+    "name": "Hindistan",
+    "region": "Asya"
+  },
+  {
+    "code": "ID",
+    "name": "Endonezya",
+    "region": "Asya"
+  },
+  {
+    "code": "IR",
+    "name": "İran",
+    "region": "Asya"
+  },
+  {
+    "code": "IQ",
+    "name": "Irak",
+    "region": "Asya"
+  },
+  {
+    "code": "IL",
+    "name": "İsrail",
+    "region": "Asya"
+  },
+  {
+    "code": "JP",
+    "name": "Japonya",
+    "region": "Asya"
+  },
+  {
+    "code": "JO",
+    "name": "Ürdün",
+    "region": "Asya"
+  },
+  {
+    "code": "KZ",
+    "name": "Kazakistan",
+    "region": "Asya"
+  },
+  {
+    "code": "KW",
+    "name": "Kuveyt",
+    "region": "Asya"
+  },
+  {
+    "code": "KG",
+    "name": "Kırgızistan",
+    "region": "Asya"
+  },
+  {
+    "code": "LA",
+    "name": "Laos",
+    "region": "Asya"
+  },
+  {
+    "code": "LB",
+    "name": "Lübnan",
+    "region": "Asya"
+  },
+  {
+    "code": "MY",
+    "name": "Malezya",
+    "region": "Asya"
+  },
+  {
+    "code": "MV",
+    "name": "Maldivler",
+    "region": "Asya"
+  },
+  {
+    "code": "MN",
+    "name": "Moğolistan",
+    "region": "Asya"
+  },
+  {
+    "code": "MM",
+    "name": "Myanmar",
+    "region": "Asya"
+  },
+  {
+    "code": "NP",
+    "name": "Nepal",
+    "region": "Asya"
+  },
+  {
+    "code": "KP",
+    "name": "Kuzey Kore",
+    "region": "Asya"
+  },
+  {
+    "code": "OM",
+    "name": "Umman",
+    "region": "Asya"
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "region": "Asya"
+  },
+  {
+    "code": "PS",
+    "name": "Filistin",
+    "region": "Asya"
+  },
+  {
+    "code": "PH",
+    "name": "Filipinler",
+    "region": "Asya"
+  },
+  {
+    "code": "QA",
+    "name": "Katar",
+    "region": "Asya"
+  },
+  {
+    "code": "SA",
+    "name": "Suudi Arabistan",
+    "region": "Asya"
+  },
+  {
+    "code": "SG",
+    "name": "Singapur",
+    "region": "Asya"
+  },
+  {
+    "code": "KR",
+    "name": "Güney Kore",
+    "region": "Asya"
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "region": "Asya"
+  },
+  {
+    "code": "SY",
+    "name": "Suriye",
+    "region": "Asya"
+  },
+  {
+    "code": "TJ",
+    "name": "Tacikistan",
+    "region": "Asya"
+  },
+  {
+    "code": "TH",
+    "name": "Tayland",
+    "region": "Asya"
+  },
+  {
+    "code": "TL",
+    "name": "Doğu Timor",
+    "region": "Asya"
+  },
+  {
+    "code": "TR",
+    "name": "Türkiye",
+    "region": "Asya"
+  },
+  {
+    "code": "TM",
+    "name": "Türkmenistan",
+    "region": "Asya"
+  },
+  {
+    "code": "AE",
+    "name": "Birleşik Arap Emirlikleri",
+    "region": "Asya"
+  },
+  {
+    "code": "UZ",
+    "name": "Özbekistan",
+    "region": "Asya"
+  },
+  {
+    "code": "VN",
+    "name": "Vietnam",
+    "region": "Asya"
+  },
+  {
+    "code": "YE",
+    "name": "Yemen",
+    "region": "Asya"
+  },
+  {
+    "code": "AL",
+    "name": "Arnavutluk",
+    "region": "Avrupa"
+  },
+  {
+    "code": "AD",
+    "name": "Andorra",
+    "region": "Avrupa"
+  },
+  {
+    "code": "AT",
+    "name": "Avusturya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "BY",
+    "name": "Belarus",
+    "region": "Avrupa"
+  },
+  {
+    "code": "BE",
+    "name": "Belçika",
+    "region": "Avrupa"
+  },
+  {
+    "code": "BA",
+    "name": "Bosna-Hersek",
+    "region": "Avrupa"
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaristan",
+    "region": "Avrupa"
+  },
+  {
+    "code": "HR",
+    "name": "Hırvatistan",
+    "region": "Avrupa"
+  },
+  {
+    "code": "CZ",
+    "name": "Çekya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "DK",
+    "name": "Danimarka",
+    "region": "Avrupa"
+  },
+  {
+    "code": "EE",
+    "name": "Estonya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "FI",
+    "name": "Finlandiya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "FR",
+    "name": "Fransa",
+    "region": "Avrupa"
+  },
+  {
+    "code": "DE",
+    "name": "Almanya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "GR",
+    "name": "Yunanistan",
+    "region": "Avrupa"
+  },
+  {
+    "code": "VA",
+    "name": "Vatikan",
+    "region": "Avrupa"
+  },
+  {
+    "code": "HU",
+    "name": "Macaristan",
+    "region": "Avrupa"
+  },
+  {
+    "code": "IS",
+    "name": "İzlanda",
+    "region": "Avrupa"
+  },
+  {
+    "code": "IE",
+    "name": "İrlanda",
+    "region": "Avrupa"
+  },
+  {
+    "code": "IT",
+    "name": "İtalya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "LV",
+    "name": "Letonya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "LI",
+    "name": "Lihtenştayn",
+    "region": "Avrupa"
+  },
+  {
+    "code": "LT",
+    "name": "Litvanya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "LU",
+    "name": "Lüksemburg",
+    "region": "Avrupa"
+  },
+  {
+    "code": "MT",
+    "name": "Malta",
+    "region": "Avrupa"
+  },
+  {
+    "code": "MD",
+    "name": "Moldova",
+    "region": "Avrupa"
+  },
+  {
+    "code": "MC",
+    "name": "Monako",
+    "region": "Avrupa"
+  },
+  {
+    "code": "ME",
+    "name": "Karadağ",
+    "region": "Avrupa"
+  },
+  {
+    "code": "NL",
+    "name": "Hollanda",
+    "region": "Avrupa"
+  },
+  {
+    "code": "MK",
+    "name": "Kuzey Makedonya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "NO",
+    "name": "Norveç",
+    "region": "Avrupa"
+  },
+  {
+    "code": "PL",
+    "name": "Polonya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "PT",
+    "name": "Portekiz",
+    "region": "Avrupa"
+  },
+  {
+    "code": "RO",
+    "name": "Romanya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "RU",
+    "name": "Rusya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "SM",
+    "name": "San Marino",
+    "region": "Avrupa"
+  },
+  {
+    "code": "RS",
+    "name": "Sırbistan",
+    "region": "Avrupa"
+  },
+  {
+    "code": "SK",
+    "name": "Slovakya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "SI",
+    "name": "Slovenya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "ES",
+    "name": "İspanya",
+    "region": "Avrupa"
+  },
+  {
+    "code": "SE",
+    "name": "İsveç",
+    "region": "Avrupa"
+  },
+  {
+    "code": "CH",
+    "name": "İsviçre",
+    "region": "Avrupa"
+  },
+  {
+    "code": "UA",
+    "name": "Ukrayna",
+    "region": "Avrupa"
+  },
+  {
+    "code": "GB",
+    "name": "Birleşik Krallık",
+    "region": "Avrupa"
+  },
+  {
+    "code": "AG",
+    "name": "Antigua ve Barbuda",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "BS",
+    "name": "Bahamalar",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "BB",
+    "name": "Barbados",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "BZ",
+    "name": "Belize",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "CA",
+    "name": "Kanada",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "CR",
+    "name": "Kosta Rika",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "CU",
+    "name": "Küba",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "DM",
+    "name": "Dominika",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "DO",
+    "name": "Dominik Cumhuriyeti",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "SV",
+    "name": "El Salvador",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "GD",
+    "name": "Grenada",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "GT",
+    "name": "Guatemala",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "HT",
+    "name": "Haiti",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "HN",
+    "name": "Honduras",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "JM",
+    "name": "Jamaika",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "MX",
+    "name": "Meksika",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "NI",
+    "name": "Nikaragua",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "PA",
+    "name": "Panama",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "KN",
+    "name": "Saint Kitts ve Nevis",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "LC",
+    "name": "Saint Lucia",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "VC",
+    "name": "Saint Vincent ve Grenadinler",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "TT",
+    "name": "Trinidad ve Tobago",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "US",
+    "name": "ABD",
+    "region": "Kuzey Amerika ve Karayipler"
+  },
+  {
+    "code": "AR",
+    "name": "Arjantin",
+    "region": "Güney Amerika"
+  },
+  {
+    "code": "BO",
+    "name": "Bolivya",
+    "region": "Güney Amerika"
+  },
+  {
+    "code": "BR",
+    "name": "Brezilya",
+    "region": "Güney Amerika"
+  },
+  {
+    "code": "CL",
+    "name": "Şili",
+    "region": "Güney Amerika"
+  },
+  {
+    "code": "CO",
+    "name": "Kolombiya",
+    "region": "Güney Amerika"
+  },
+  {
+    "code": "EC",
+    "name": "Ekvador",
+    "region": "Güney Amerika"
+  },
+  {
+    "code": "GY",
+    "name": "Guyana",
+    "region": "Güney Amerika"
+  },
+  {
+    "code": "PY",
+    "name": "Paraguay",
+    "region": "Güney Amerika"
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "region": "Güney Amerika"
+  },
+  {
+    "code": "SR",
+    "name": "Surinam",
+    "region": "Güney Amerika"
+  },
+  {
+    "code": "UY",
+    "name": "Uruguay",
+    "region": "Güney Amerika"
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "region": "Güney Amerika"
+  },
+  {
+    "code": "AU",
+    "name": "Avustralya",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "FJ",
+    "name": "Fiji",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "KI",
+    "name": "Kiribati",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "MH",
+    "name": "Marshall Adaları",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "FM",
+    "name": "Mikronezya",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "NR",
+    "name": "Nauru",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "NZ",
+    "name": "Yeni Zelanda",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "PW",
+    "name": "Palau",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "PG",
+    "name": "Papua Yeni Gine",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "WS",
+    "name": "Samoa",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "SB",
+    "name": "Solomon Adaları",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "TO",
+    "name": "Tonga",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "TV",
+    "name": "Tuvalu",
+    "region": "Okyanusya"
+  },
+  {
+    "code": "VU",
+    "name": "Vanuatu",
+    "region": "Okyanusya"
+  }
+]
