@@ -47,7 +47,7 @@ Windows'ta `gradlew.bat assembleDemo` kullanılır. APK `android/app/build/outpu
 
 ## Doğrulama ve veri
 
-0.6.0 üretim derlemesi, dört ekran genişliğinde takvim/form/plan akışları, 12 web güvenlik senaryosu ve statik APK kontrolleri geçti. Bağımlılık taramasında bilinen açık bulunmadı. Android emülatörünün sistem arayüzü yanıt vermedi ve temiz açılışı çevrimdışı kaldı; bu sürümün Android çalışma testi tamamlanamadı. Fiziksel telefon testi henüz yapılmadı. Sonuçlar Releases içindeki `verification.json` dosyasında bulunur.
+0.6.0 üretim derlemesi, dört ekran genişliğinde takvim/form/plan akışları, 12 web güvenlik senaryosu ve statik APK kontrolleri geçti. Bağımlılık taramasında bilinen açık bulunmadı. Emülatör sorunu giderildi; 10 Android kontrolü, takvim, klavye açıkken ürün kaydı, tarif/sayaç/fotoğraf akışları ve tam emülatör yeniden başlatmasında kalıcılık geçti. [Android test raporu](docs/ANDROID_TESTS.md). Fiziksel telefon testi henüz yapılmadı. Sonuçlar Releases içindeki `verification.json` dosyasında bulunur.
 
 Hesap, veritabanı, uzak API ve Android internet izni yoktur. Ürünler, listeler ve tercihler cihazda tutulur. Tarifler ev mutfağı yorumlarıdır; yaklaşık süreler ve ön hazırlıklar tariflerde belirtilir.
 

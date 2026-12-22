@@ -2,6 +2,8 @@
 
 ## 0.6.0
 
+- Android emülatörü düzeltildi; 10 kontrol ve cihaz akışları aynı 0.6.0 APK üzerinde doğrulandı.
+
 - Tüketim tarihi ve haftalık plan için Türkçe, temaya uyumlu takvim.
 - Tariflerdeki teknik kaynak açıklamaları ana akıştan kaldırıldı.
 - Gerekli görsel lisansları Uygulama hakkında bölümünde toplandı.
