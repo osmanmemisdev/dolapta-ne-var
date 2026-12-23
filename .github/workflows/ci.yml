@@ -14,3 +14,12 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm audit --audit-level=high
+      - run: npx playwright install --with-deps chromium
+      - name: Check backup and cooking session
+        run: |
+          npm run preview -- --host 127.0.0.1 --port 4173 &
+          for i in {1..30}; do
+            if curl -fsS http://127.0.0.1:4173/ > /dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/backup-timer-probe.mjs

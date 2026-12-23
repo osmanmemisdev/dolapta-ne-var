@@ -3,6 +3,11 @@ import { App as CapacitorApp } from '@capacitor/app'
 import { Capacitor } from '@capacitor/core'
 import type { PluginListenerHandle } from '@capacitor/core'
 import './App.css'
+import BackupModal from './components/BackupModal'
+import {COOKING_KEY,isCookingSession,backupEntries} from './userData'
+import type {CookingSession,UserData} from './userData'
+import {restoreStored} from './storage'
+import {cookingSteps} from './recipeGuidance'
 import { useDialog } from './useDialog'
 import type { Filter, Food, MealPlan, Modal, NavTarget, RecipeSuggestion, ShoppingListItem } from './types'
 import { dateAfter, FAVORITES_KEY, findFoodForIngredient, getDaysLeft, MEAL_PLAN_KEY, normalizeIngredient, recipeCatalog, SAVED_KEY, SHOPPING_LIST_KEY, starterFoods, STORAGE_KEY } from './data'
@@ -69,6 +74,7 @@ function getWeekDates() {
 }
 
 function App() {
+  const [activeCooking,setActiveCooking]=useState<CookingSession|null>(()=>readStored(COOKING_KEY,null,(v):v is CookingSession|null=>v===null||isCookingSession(v)))
   const [foods, setFoods] = useState<Food[]>(() => readStored(STORAGE_KEY, starterFoods, isFoodList))
   const [savedCount, setSavedCount] = useState(() => readStoredCount(SAVED_KEY, 0))
   const [favoriteIds, setFavoriteIds] = useState<string[]>(() => readStored(FAVORITES_KEY, [], isFavoriteIds))
@@ -185,6 +191,27 @@ function App() {
       return
     }
     window.location.hash = routePaths[target]
+  }
+
+  function saveCooking(session:CookingSession|null){
+    if(!writeStored(COOKING_KEY,session))setStorageWarning(true)
+    setActiveCooking(session)
+  }
+  function startCooking(){
+    if(!selectedRecipe)return
+    if(activeCooking?.recipeId!==selectedRecipe.id||activeCooking.experience!==experience){
+      saveCooking({recipeId:selectedRecipe.id,experience,servings:recipeServings,step:0,remaining:(cookingSteps(selectedRecipe,experience)[0].minutes??0)*60,deadlineAt:null})
+    }else setRecipeServings(activeCooking.servings)
+    setModal('cook')
+  }
+  function resumeCooking(){
+    if(!activeCooking)return
+    setSelectedRecipeId(activeCooking.recipeId);setRecipeServings(activeCooking.servings);setModal('cook')
+  }
+  function restoreBackup(data:UserData){
+    if(!restoreStored(backupEntries(data)))return false
+    setFoods(data.foods);setSavedCount(data.savedCount);setFavoriteIds(data.favoriteIds);setShoppingItems(data.shoppingItems);setMealPlan(data.mealPlan);setExperience(data.experience);setFilter('Tümü');setStorageWarning(false)
+    return true
   }
 
   function openAddModal() {
@@ -352,12 +379,13 @@ function App() {
           {(activeNav === 'home' || activeNav === 'pantry') && <button className="primary-button add-top-button" type="button" onClick={openAddModal}><Icon name="plus" size={18} /> Ürün ekle</button>}
         </div>
 
+        {activeCooking&&<aside className="cooking-resume"><div><strong>Pişirmeye kaldığın yerden devam et</strong><p>{recipeCatalog.find(r=>r.id===activeCooking.recipeId)?.title} · Adım {activeCooking.step+1}</p></div><button className="primary-button" onClick={resumeCooking}>Pişirmeye devam et</button><button className="recipe-plan-action" onClick={()=>saveCooking(null)}>Oturumu bitir</button></aside>}
         {activeNav === 'home' && <HomePage foods={foods} savedCount={savedCount} urgentCount={urgentCount} featuredRecipe={featuredRecipe} favoriteIds={favoriteIds} onNavigate={navigateTo} onOpenRecipe={openRecipe} onFavorite={favoriteRecipe} />}
         {activeNav === 'pantry' && <PantryPage foods={foods} visibleFoods={visibleFoods} filter={filter} consumingFoodIds={consumingFoodIds} onFilter={setFilter} onAdd={openAddModal} onConsumed={markConsumed} />}
         {activeNav === 'recipes' && <RecipesPage recipes={allRecipeSuggestions} experience={experience} onExperience={setExperience} favoriteIds={favoriteIds} mealPlan={mealPlan} shoppingCount={shoppingItems.filter((item) => !item.checked).length} onOpenRecipe={openRecipe} onFavorite={favoriteRecipe} onOpenShopping={() => setModal('shopping')} onOpenPlanPicker={openPlanPicker} onRemovePlan={removeMealPlan} onGoToPantry={() => navigateTo('pantry')} />}
         {activeNav === 'impact' && <ImpactPage savedCount={savedCount} foodsCount={foods.length} onNavigate={navigateTo} />}
 
-        <footer className="page-footer"><details className="app-about"><summary>Uygulama hakkında</summary><p>Dolapta Ne Var · 0.6.0</p><button className="photo-credits-open" type="button" onClick={() => setModal('credits')}>Telif ve lisanslar</button></details><span>Güzel şeyler çöpe gitmesin.</span><span>Sevgiyle, dolapta ne var? <span className="footer-heart">♥</span></span></footer>
+        <footer className="page-footer"><details className="app-about"><summary>Uygulama hakkında</summary><p>Dolapta Ne Var · 0.7.0</p><button className="photo-credits-open" onClick={()=>setModal('backup')}>Yedekleme ve geri yükleme</button><button className="photo-credits-open" type="button" onClick={() => setModal('credits')}>Telif ve lisanslar</button></details><span>Güzel şeyler çöpe gitmesin.</span><span>Sevgiyle, dolapta ne var? <span className="footer-heart">♥</span></span></footer>
       </div>
     </main>
 
@@ -367,7 +395,7 @@ function App() {
       <button type="button" className={activeNav === 'recipes' ? 'active' : ''} aria-current={activeNav === 'recipes' ? 'page' : undefined} onClick={() => navigateTo('recipes')}><Icon name="book" size={20} /><span>Tarifler</span></button>
     </nav>
 
-    {modal && modal !== 'cook' && modal !== 'shopping' && modal !== 'credits' && <div className={`modal-backdrop ${modal === 'add' ? 'food-entry-backdrop' : ''}`} role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setModal(null) }}>
+    {modal && modal !== 'cook' && modal !== 'shopping' && modal !== 'credits' && modal !== 'backup' && <div className={`modal-backdrop ${modal === 'add' ? 'food-entry-backdrop' : ''}`} role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setModal(null) }}>
       <section className={`modal-sheet ${modal === 'add' ? 'add-modal' : modal === 'recipe' ? 'recipe-modal' : modal === 'plan' ? 'plan-modal' : ''}`} role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div className="modal-grabber" />
         <div className="modal-header"><div><p className="eyebrow">{modal === 'add' ? 'DOLABINA EKLE' : modal === 'plan' ? 'HAFTALIK MENÜ' : 'ADIM ADIM'}</p><h2 id="modal-title">{modal === 'add' ? 'Yeni ürün ekle' : modal === 'plan' ? 'Haftalık plana ekle' : selectedRecipe?.title ?? 'Tarif bulalım'}</h2></div><button type="button" className="icon-button close-button" aria-label="Kapat" onClick={() => setModal(null)}><Icon name="close" size={20} /></button></div>
@@ -387,11 +415,12 @@ function App() {
           {selectedRecipe.matchedFoods.length > 0 && <p className="recipe-pantry-note">Dolabında: {selectedRecipe.matchedFoods.map((food) => food.name).join(', ')}</p>}
           {selectedRecipe.missing.length > 0 && <div className="missing-shopping-cta"><p>Eksik: {selectedRecipe.missing.join(', ')}</p><button type="button" onClick={addMissingToShoppingList}><Icon name="basket" size={16} /> Eksikleri listeye ekle</button></div>}
           <RecipeInstructions recipe={selectedRecipe} experience={experience}/>
-          <div className="recipe-action-row"><button className="primary-button" type="button" onClick={() => setModal('cook')}><Icon name="clock" size={17} /> Pişirmeye başla</button><button className="recipe-plan-action" type="button" onClick={() => openPlanPicker(undefined, selectedRecipe)}><Icon name="plus" size={16} /> Haftalık plana ekle</button><button className={`recipe-modal-favorite ${favoriteIds.includes(selectedRecipe.id) ? 'is-favorite' : ''}`} type="button" aria-pressed={favoriteIds.includes(selectedRecipe.id)} onClick={() => favoriteRecipe(selectedRecipe)}><Icon name="heart" size={17} /> {favoriteIds.includes(selectedRecipe.id) ? 'Favorilerde' : 'Favoriye ekle'}</button></div>
+          {activeCooking&&(activeCooking.recipeId!==selectedRecipe.id||activeCooking.experience!==experience)&&<p className="form-note">Yeni pişirmeye başlamak önceki pişirme oturumunun yerini alır.</p>}<div className="recipe-action-row"><button className="primary-button" type="button" onClick={startCooking}><Icon name="clock" size={17} /> Pişirmeye başla</button><button className="recipe-plan-action" type="button" onClick={() => openPlanPicker(undefined, selectedRecipe)}><Icon name="plus" size={16} /> Haftalık plana ekle</button><button className={`recipe-modal-favorite ${favoriteIds.includes(selectedRecipe.id) ? 'is-favorite' : ''}`} type="button" aria-pressed={favoriteIds.includes(selectedRecipe.id)} onClick={() => favoriteRecipe(selectedRecipe)}><Icon name="heart" size={17} /> {favoriteIds.includes(selectedRecipe.id) ? 'Favorilerde' : 'Favoriye ekle'}</button></div>
         </div> : <div className="recipe-details"><p>Tarif eşleştirmek için dolabına birkaç ürün ekle.</p></div>}
       </section>
     </div>}
-    {modal === 'cook' && selectedRecipe && <CookingMode key={`${selectedRecipe.id}-${experience}`} recipe={selectedRecipe} experience={experience} servings={recipeServings} onClose={() => setModal('recipe')} />}
+    {modal === 'cook' && selectedRecipe && activeCooking && <CookingMode key={`${activeCooking.recipeId}-${activeCooking.experience}`} recipe={selectedRecipe} experience={activeCooking.experience} servings={activeCooking.servings} initial={activeCooking} onSave={saveCooking} onFinish={()=>{saveCooking(null);setModal('recipe')}} onClose={() => setModal('recipe')} />}
+    {modal === 'backup' && <BackupModal data={{foods,savedCount,favoriteIds,shoppingItems,mealPlan,experience}} onRestore={restoreBackup} onClose={()=>setModal(null)}/> }
     {modal === 'shopping' && <ShoppingListModal items={shoppingItems} onToggle={toggleShoppingItem} onRemove={removeShoppingItem} onClose={() => setModal(null)} />}
     {modal === 'credits' && <PhotoCredits onClose={() => setModal(null)} />}
     {toast && <div className="toast-message" role="status"><span><Icon name="check" size={16} /></span>{toast}</div>}

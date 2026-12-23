@@ -1,5 +1,13 @@
 # Sürüm notları
 
+## 0.7.0
+
+- Android sistem dosya seçicisi ve web üzerinden JSON yedekleme.
+- Doğrulama, önizleme ve açık onayla geri yükleme; yazma hatasında önceki kayıtlara dönüş.
+- Tarif, porsiyon, anlatım, adım ve çalışan/duraklatılmış sayacın kaydı ve yeniden açılışta devamı.
+- Yedekleme/sayaç testleri ve CI tarayıcı kontrolü.
+- Uygulama kapalıyken sesli alarm verilmez.
+
 ## 0.6.0
 
 - Android emülatörü düzeltildi; 10 kontrol ve cihaz akışları aynı 0.6.0 APK üzerinde doğrulandı.

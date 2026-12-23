@@ -25,9 +25,10 @@ def find_visible(adb,serial,path,label=None,class_name=None):
  for _ in range(12):
   root=dump_ui(adb,serial,path)
   nodes=[n for n in root.iter('node') if (class_name and n.get('class')==class_name) or (label and any(label in n.get(key,'') for key in ['text','content-desc']))]
-  nodes.sort(key=lambda n:(n.get('clickable')!='true',not any(n.get(key)==label for key in ['text','content-desc'])))
+  nodes.sort(key=lambda n:(not any(n.get(key)==label for key in ['text','content-desc']),n.get('clickable')!='true'))
   modal=any('Dialog' in n.get('class','') for n in root.iter('node'))
   bottom=height*(.95 if modal else .97 if label in ['Tarifler','Dolabım','Özet'] else .81)
+  if modal and any(n.get('text')=='PİŞİRME MODU' for n in root.iter('node')) and label not in ['Sonraki adım','Önceki adım','Afiyet olsun!']:bottom=height*.80
   for node in nodes:
    x1,y1,x2,y2=bounds(node)
    if x2>x1 and y2>y1 and 48<(y1+y2)/2<bottom:return node

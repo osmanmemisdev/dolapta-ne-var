@@ -10,7 +10,7 @@ export type Food = {
 }
 
 export type Filter = 'Tümü' | 'Yaklaşan' | 'Bugün'
-export type Modal = 'add' | 'recipe' | 'shopping' | 'plan' | 'cook' | 'credits' | null
+export type Modal = 'add' | 'recipe' | 'shopping' | 'plan' | 'cook' | 'credits' | 'backup' | null
 export type NavTarget = 'home' | 'pantry' | 'recipes' | 'impact'
 export type CookingExperience = 'beginner' | 'experienced'
 export type CookingStep = { title: string; instruction: string; tip?: string; doneWhen?: string; minutes?: number }

@@ -14,10 +14,11 @@ Dolabındaki ürünleri takip et, elindeki malzemelerle yemek keşfet ve haftal�
 - Porsiyon ayarı, adım sayaçları, favoriler ve eksikleri alışveriş listesine ekleme.
 - Haftalık yemek planı ve temaya uygun Türkçe takvim.
 - Hesapsız, cihazda kayıt ve çevrimdışı kullanım.
+- JSON dosyasına yedekleme, önizlemeli geri yükleme ve kaldığın pişirme adımına/sayacına devam etme.
 
 ## Android'de deneme
 
-Releases bölümünden APK'yı telefonuna indirip aç. Mevcut aynı imzalı demoyu kaldırmadan üzerine güncelle. Uygulamayı kaldırmak veya verilerini temizlemek yerel kayıtları siler.
+Releases bölümünden APK'yı telefonuna indirip aç. Mevcut aynı imzalı demoyu kaldırmadan üzerine güncelle. Uygulamayı kaldırmak veya verilerini temizlemek yerel kayıtları siler. Önce Uygulama hakkında bölümünden dosyaya yedek alabilirsin.
 
 Android 8 ve üzeri desteklenir. Demo geliştirme anahtarıyla imzalanmıştır; mağaza sürümü değildir. Fiziksel telefon uyumluluğu cihaz bazında kontrol edilmelidir.
 
@@ -47,7 +48,7 @@ Windows'ta `gradlew.bat assembleDemo` kullanılır. APK `android/app/build/outpu
 
 ## Doğrulama ve veri
 
-0.6.0 üretim derlemesi, dört ekran genişliğinde takvim/form/plan akışları, 12 web güvenlik senaryosu ve statik APK kontrolleri geçti. Bağımlılık taramasında bilinen açık bulunmadı. Emülatör sorunu giderildi; 10 Android kontrolü, takvim, klavye açıkken ürün kaydı, tarif/sayaç/fotoğraf akışları ve tam emülatör yeniden başlatmasında kalıcılık geçti. [Android test raporu](docs/ANDROID_TESTS.md). Fiziksel telefon testi henüz yapılmadı. Sonuçlar Releases içindeki `verification.json` dosyasında bulunur.
+0.7.0 yedekleme ve kalıcı sayaç sürümüdür. Android sistem dosya seçicisi, force-stop sonrası sayaç/kayıt kalıcılığı, dört mobil ekran genişliği, 10 Android kontrolü ve 12 web güvenlik senaryosu geçti. npm audit bilinen açık bildirmedi. [Sürüm ve test ayrıntıları](docs/RELEASE_0.7.0.md). Fiziksel telefon testi henüz yapılmadı. Uygulama kapalıyken sesli alarm verilmez. Güncel APK kanıtı Releases içindeki `verification.json` dosyasındadır.
 
 Hesap, veritabanı, uzak API ve Android internet izni yoktur. Ürünler, listeler ve tercihler cihazda tutulur. Tarifler ev mutfağı yorumlarıdır; yaklaşık süreler ve ön hazırlıklar tariflerde belirtilir.
 

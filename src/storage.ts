@@ -132,3 +132,16 @@ export function writeStoredString(key: string, value: string): boolean {
     return false
   }
 }
+
+export function restoreStored(entries:[string,string][]):boolean {
+ if(entries.some(([key,value])=>protectedStorageKeys.has(key)||value.length>MAX_STORED_CHARACTERS))return false
+ const previous:[string,string|null][]=[]
+ try {
+  for(const [key] of entries)previous.push([key,localStorage.getItem(key)])
+  for(const [key,value] of entries)localStorage.setItem(key,value)
+  return true
+ }catch{
+  for(const [key,value] of previous){try{if(value===null)localStorage.removeItem(key);else localStorage.setItem(key,value)}catch{/* Keep recovery records untouched. */}}
+  return false
+ }
+}

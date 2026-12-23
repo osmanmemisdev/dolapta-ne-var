@@ -1,0 +1,205 @@
+{
+  "version": "0.7.0",
+  "versionCode": 9,
+  "status": "pass",
+  "verified_at": "2026-12-23T05:51:19.444430+00:00",
+  "sha256": "11e6c4f682f306134b4b88ed52da058c03d6373e938f219bc9bc05a13f3c1cf7",
+  "bytes": 25075011,
+  "backup_timer_browser": {
+    "status": "pass",
+    "checks": [
+      "All six data groups export with versioned schema",
+      "Unknown schema, malformed JSON, oversized file and invalid photo rejected without replacement",
+      "Preview and cancel preserve data; explicit replacement of all groups survives reload",
+      "Mid-import quota failure restores previous groups",
+      "Recipe, experience, servings, step and paused remaining time survive reload",
+      "Close and reload retain running deadline",
+      "Reset and elapsed deadline restore correct timer state",
+      "Explicit end clears session; corrupt session safely rejected"
+    ]
+  },
+  "backup_timer_android": {
+    "status": "pass",
+    "apk_sha256": "11e6c4f682f306134b4b88ed52da058c03d6373e938f219bc9bc05a13f3c1cf7",
+    "checks": [
+      "Android SAF save creates readable versioned JSON with all six groups",
+      "Android SAF import preview, explicit replacement, cancellation and persistence",
+      "Running deadline advances over force-stop; step and paused timer survive relaunch",
+      "Explicit session end stays cleared after relaunch"
+    ]
+  },
+  "android_security": {
+    "serial": "emulator-5560",
+    "package": "com.dolaptanevar.app",
+    "apk": "android/app/build/outputs/apk/demo/app-demo.apk",
+    "apk_sha256": "11e6c4f682f306134b4b88ed52da058c03d6373e938f219bc9bc05a13f3c1cf7",
+    "results": [
+      {
+        "name": "Android boot completed; test caller is unprivileged shell",
+        "status": "pass",
+        "detail": {
+          "api": "37",
+          "caller": "uid=2000(shell) gid=2000(shell) groups=2000(shell),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:shell:s0"
+        }
+      },
+      {
+        "name": "Final APK launches and renders its actual home screen",
+        "status": "pass",
+        "detail": "Cold launch and home WebView visible"
+      },
+      {
+        "name": "run-as cannot assume the app UID",
+        "status": "pass",
+        "detail": {
+          "exit": 1,
+          "response": "run-as: package not debuggable: com.dolaptanevar.app"
+        }
+      },
+      {
+        "name": "Private application directory cannot be listed by shell",
+        "status": "pass",
+        "detail": {
+          "exit": 1,
+          "response": "ls: /data/user/0/com.dolaptanevar.app: Permission denied"
+        }
+      },
+      {
+        "name": "Unexported FileProvider denies external read",
+        "status": "pass",
+        "detail": {
+          "exit": 0,
+          "response": "Error while accessing provider:com.dolaptanevar.app.fileprovider\njava.lang.SecurityException: Permission Denial: opening provider androidx.core.content.FileProvider from (null) (pid=5025, uid=2000) that is not exported from UID 10235\n\tat android.os.Parcel.createExceptionOrNull(Parcel.java:3392)\n\tat android.os.Parcel.createException(Parcel.java:3376)\n\tat android.os.Parcel.readException(Parcel.java:3359)\n\tat android.os.Parcel.readException(Parcel.java:3301)\n\tat android.app.IActivityManager$Stub$Proxy.getContentProviderExternal(IActivityManager.java:8487)\n\tat com.android.commands.content.Content$Command.execute(Content.java:516)\n\tat com.android.commands.content.Content.main(Content.java:735)\n\tat com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)\n\tat com.android.internal.os.RuntimeInit.main(RuntimeInit.java:367)\nCaused by: android.os.RemoteException: Remote stack trace:\n\tat com.android.server.wm.Session$$ExternalSyntheticBUOutline1.m(R8$$SyntheticClass:0)\n\tat com.android.server.am.ContentProviderHelper.checkAssociationAndPermissionLocked(ContentProviderHelper.java:737)\n\tat com.android.server.am.ContentProviderHelper.getContentProviderImpl(ContentProviderHelper.java:311)\n\tat com.android.server.am.ContentProviderHelper.getContentProviderExternalUnchecked(ContentProviderHelper.java:169)\n\tat com.android.server.am.ContentProviderHelper.getContentProviderExternal(ContentProviderHelper.java:163)"
+        }
+      },
+      {
+        "name": "FileProvider traversal path is denied before file resolution",
+        "status": "pass",
+        "detail": {
+          "exit": 0,
+          "response": "Error while accessing provider:com.dolaptanevar.app.fileprovider\njava.lang.SecurityException: Permission Denial: opening provider androidx.core.content.FileProvider from (null) (pid=5037, uid=2000) that is not exported from UID 10235\n\tat android.os.Parcel.createExceptionOrNull(Parcel.java:3392)\n\tat android.os.Parcel.createException(Parcel.java:3376)\n\tat android.os.Parcel.readException(Parcel.java:3359)\n\tat android.os.Parcel.readException(Parcel.java:3301)\n\tat android.app.IActivityManager$Stub$Proxy.getContentProviderExternal(IActivityManager.java:8487)\n\tat com.android.commands.content.Content$Command.execute(Content.java:516)\n\tat com.android.commands.content.Content.main(Content.java:735)\n\tat com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)\n\tat com.android.internal.os.RuntimeInit.main(RuntimeInit.java:367)"
+        }
+      },
+      {
+        "name": "WebView does not expose its app DevTools socket",
+        "status": "pass",
+        "detail": {
+          "app_pid": "4874",
+          "connection": "rejected/no DevTools response",
+          "response": "RemoteDisconnected"
+        }
+      },
+      {
+        "name": "Foreign URL intent cannot replace the packaged page",
+        "status": "pass",
+        "detail": "Explicit foreign VIEW intent left the packaged home UI intact"
+      },
+      {
+        "name": "Native keyboard/panel/page/home back flow",
+        "status": "pass",
+        "detail": {
+          "panel": "closed without exiting app",
+          "page": "back returns home",
+          "home": "back exits",
+          "resumed_after_exit": [
+            "      topResumedActivity=ActivityRecord{87376023 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t2}"
+          ]
+        }
+      },
+      {
+        "name": "No fatal/uncaught app error in checked runtime logs",
+        "status": "pass",
+        "detail": "No fatal/uncaught app errors in checked log channels"
+      }
+    ]
+  },
+  "web_security": {
+    "target": "http://127.0.0.1:4173",
+    "findings": [
+      {
+        "name": "Stored markup renders as text; no executable DOM",
+        "status": "pass"
+      },
+      {
+        "name": "Form input markup is harmless after save and reload",
+        "status": "pass"
+      },
+      {
+        "name": "Foreign photo URL rejected; no third-party app traffic",
+        "status": "pass"
+      },
+      {
+        "name": "Corrupt storage retained for recovery rather than silently lost",
+        "status": "pass"
+      },
+      {
+        "name": "Existing recovery is not overwritten by a second corrupt record",
+        "status": "pass"
+      },
+      {
+        "name": "Invalid counter is rejected and its original is retained",
+        "status": "pass"
+      },
+      {
+        "name": "Oversized storage does not freeze app or overwrite original",
+        "status": "pass"
+      },
+      {
+        "name": "Invalid plan keys and route injection cannot execute code",
+        "status": "pass"
+      },
+      {
+        "name": "Shopping list cap is enforced before saving (500 items)",
+        "status": "pass"
+      },
+      {
+        "name": "Storage write denial produces a visible warning without crashing",
+        "status": "pass"
+      },
+      {
+        "name": "CSP blocks inline script and off-origin data requests",
+        "status": "pass"
+      },
+      {
+        "name": "Preview blocks framing and does not serve local configuration/source",
+        "status": "pass"
+      }
+    ]
+  },
+  "calendar_browser": [
+    {
+      "width": 320,
+      "status": "pass",
+      "checks": "calendar month rollover, min date, today, escape, food persistence, week bounds, meal plan, unobtrusive licence access, no overflow"
+    },
+    {
+      "width": 390,
+      "status": "pass",
+      "checks": "calendar month rollover, min date, today, escape, food persistence, week bounds, meal plan, unobtrusive licence access, no overflow"
+    },
+    {
+      "width": 430,
+      "status": "pass",
+      "checks": "calendar month rollover, min date, today, escape, food persistence, week bounds, meal plan, unobtrusive licence access, no overflow"
+    },
+    {
+      "width": 800,
+      "status": "pass",
+      "checks": "calendar month rollover, min date, today, escape, food persistence, week bounds, meal plan, unobtrusive licence access, no overflow"
+    }
+  ],
+  "npm_audit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "apk_static": "pass",
+  "physical_phone_tested": false,
+  "limitations": [
+    "No audible alarm or system notification while app is closed",
+    "Active cooking session is stored on-device and is not part of exported backup",
+    "Physical phone and Android API 26 not verified"
+  ]
+}

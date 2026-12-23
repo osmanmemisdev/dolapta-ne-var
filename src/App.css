@@ -963,3 +963,5 @@
 .calendar-foot button { padding:7px 11px; border:0; border-radius:9px; background:#f5eddc; color:#806c42; font:inherit; font-weight:700; cursor:pointer; }
 .app-about summary { cursor:pointer; }
 .app-about p { font-size:11px; }
+
+.cooking-resume{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 22px;padding:18px;border:1px solid #dce5cf;border-radius:20px;background:#f3f6e9}.cooking-resume div{flex:1;min-width:180px}.cooking-resume p{margin:6px 0;color:#67745f;font-size:12px}.backup-modal{display:grid;gap:16px}.backup-modal>p{line-height:1.6;margin:0}.backup-preview{padding:16px;border-radius:16px;background:#eef3e5}.backup-preview button{margin:8px 8px 0 0}.app-about button{margin:5px 8px 5px 0}
