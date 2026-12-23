@@ -1,5 +1,6 @@
 import {chromium,expect} from '@playwright/test';
 import {mkdir,readFile,writeFile} from 'node:fs/promises';
+import {webcrypto} from 'node:crypto';
 const out='demo/backup-timer-review';await mkdir(out,{recursive:true});
 const browser=await chromium.launch({channel:process.env.CI?undefined:'msedge',headless:true});
 const context=await browser.newContext({viewport:{width:390,height:844},acceptDownloads:true});
@@ -12,10 +13,12 @@ async function file(obj){await page.locator('.backup-modal input[type=file]').se
 try{
  await page.goto('http://127.0.0.1:4173');
  await page.evaluate(({keys,data})=>{const values=[data.foods,data.savedCount,data.favoriteIds,data.shoppingItems,data.mealPlan,data.experience];keys.forEach((key,i)=>localStorage.setItem(key,JSON.stringify(values[i])));},{keys,data});await page.reload();await backup();
- const downloading=page.waitForEvent('download');await page.getByRole('button',{name:'Yedeği dosyaya kaydet'}).click();const download=await downloading;await download.saveAs(out+'/roundtrip.json');const exported=JSON.parse(await readFile(out+'/roundtrip.json','utf8'));expect(exported.data).toEqual(data);checks.push('All six data groups export with versioned schema');
+ const password='Only-a-test-passphrase-2026';await page.getByLabel('Yedek parolası',{exact:true}).fill(password);await page.getByLabel('Parolayı tekrar yaz').fill(password);
+ const downloading=page.waitForEvent('download');await page.getByRole('button',{name:'Şifreli yedeği kaydet',exact:true}).click();const download=await downloading;await download.saveAs(out+'/roundtrip.json');const sealed=JSON.parse(await readFile(out+'/roundtrip.json','utf8'));
+ const material=await webcrypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveKey']);const key=await webcrypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:Buffer.from(sealed.encryption.salt,'base64'),iterations:600000},material,{name:'AES-GCM',length:256},false,['decrypt']);const raw=await webcrypto.subtle.decrypt({name:'AES-GCM',iv:Buffer.from(sealed.encryption.iv,'base64'),additionalData:new TextEncoder().encode('dolapta-ne-var:backup:v2'),tagLength:128},key,Buffer.from(sealed.ciphertext,'base64'));const exported=JSON.parse(new TextDecoder().decode(raw));expect(exported.data).toEqual(data);checks.push('All six data groups export encrypted and interoperate with Node Web Crypto');
  await file({...exported,schemaVersion:999});await expect(page.getByRole('status')).toContainText('desteklenmiyor');expect(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),keys[0])).toEqual(data.foods);
- await file('{bad json');await expect(page.getByRole('status')).toContainText('geçerli bir JSON');
- await file('x'.repeat(1_000_001));await expect(page.getByRole('status')).toContainText('en fazla 1 MB');
+ await file('{bad json');await expect(page.getByRole('status')).toContainText('geçerli bir yedek');
+ await file('x'.repeat(2_000_001));await expect(page.getByRole('status')).toContainText('en fazla 2 MB');
  await file({...exported,data:{...data,foods:[{...data.foods[0],imageId:'https://invalid.example/x'}]}});await expect(page.getByRole('status')).toContainText('desteklenmiyor');checks.push('Unknown schema, malformed JSON, oversized file and invalid photo rejected without replacement');
  const replacement={...data,foods:[],savedCount:0,favoriteIds:[],shoppingItems:[],mealPlan:{},experience:'beginner'};
  await file({...exported,data:replacement});await expect(page.locator('.backup-preview')).toContainText('0 ürün');expect(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),keys[0])).toEqual(data.foods);await page.getByRole('button',{name:'Vazgeç',exact:true}).click();expect(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),keys[0])).toEqual(data.foods);

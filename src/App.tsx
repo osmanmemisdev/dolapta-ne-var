@@ -385,7 +385,7 @@ function App() {
         {activeNav === 'recipes' && <RecipesPage recipes={allRecipeSuggestions} experience={experience} onExperience={setExperience} favoriteIds={favoriteIds} mealPlan={mealPlan} shoppingCount={shoppingItems.filter((item) => !item.checked).length} onOpenRecipe={openRecipe} onFavorite={favoriteRecipe} onOpenShopping={() => setModal('shopping')} onOpenPlanPicker={openPlanPicker} onRemovePlan={removeMealPlan} onGoToPantry={() => navigateTo('pantry')} />}
         {activeNav === 'impact' && <ImpactPage savedCount={savedCount} foodsCount={foods.length} onNavigate={navigateTo} />}
 
-        <footer className="page-footer"><details className="app-about"><summary>Uygulama hakkında</summary><p>Dolapta Ne Var · 0.7.0</p><button className="photo-credits-open" onClick={()=>setModal('backup')}>Yedekleme ve geri yükleme</button><button className="photo-credits-open" type="button" onClick={() => setModal('credits')}>Telif ve lisanslar</button></details><span>Güzel şeyler çöpe gitmesin.</span><span>Sevgiyle, dolapta ne var? <span className="footer-heart">♥</span></span></footer>
+        <footer className="page-footer"><details className="app-about"><summary>Uygulama hakkında</summary><p>Dolapta Ne Var · 0.7.1</p><button className="photo-credits-open" onClick={()=>setModal('backup')}>Yedekleme ve geri yükleme</button><button className="photo-credits-open" type="button" onClick={() => setModal('credits')}>Telif ve lisanslar</button></details><span>Güzel şeyler çöpe gitmesin.</span><span>Sevgiyle, dolapta ne var? <span className="footer-heart">♥</span></span></footer>
       </div>
     </main>
 

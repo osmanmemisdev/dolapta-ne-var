@@ -1,5 +1,11 @@
 # Sürüm notları
 
+## 0.7.1
+
+- Parola ve tekrarı ile AES-GCM şifreli yedekler; doğru parola sonrası önizleme.
+- Eski açık JSON içe aktarma uyarısı ve 2 MB şifreli dosya sınırı.
+- Tarayıcı/Node ve Android dosya akışı kontrolleri.
+
 ## 0.7.0
 
 - Android sistem dosya seçicisi ve web üzerinden JSON yedekleme.

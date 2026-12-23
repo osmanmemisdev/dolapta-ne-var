@@ -14,7 +14,7 @@ Dolabındaki ürünleri takip et, elindeki malzemelerle yemek keşfet ve haftal�
 - Porsiyon ayarı, adım sayaçları, favoriler ve eksikleri alışveriş listesine ekleme.
 - Haftalık yemek planı ve temaya uygun Türkçe takvim.
 - Hesapsız, cihazda kayıt ve çevrimdışı kullanım.
-- JSON dosyasına yedekleme, önizlemeli geri yükleme ve kaldığın pişirme adımına/sayacına devam etme.
+- Parolayla şifreli dosyaya yedekleme, önizlemeli geri yükleme ve kaldığın pişirmeye devam etme.
 
 ## Android'de deneme
 
@@ -48,7 +48,7 @@ Windows'ta `gradlew.bat assembleDemo` kullanılır. APK `android/app/build/outpu
 
 ## Doğrulama ve veri
 
-0.7.0 yedekleme ve kalıcı sayaç sürümüdür. Android sistem dosya seçicisi, force-stop sonrası sayaç/kayıt kalıcılığı, dört mobil ekran genişliği, 10 Android kontrolü ve 12 web güvenlik senaryosu geçti. npm audit bilinen açık bildirmedi. [Sürüm ve test ayrıntıları](docs/RELEASE_0.7.0.md). Fiziksel telefon testi henüz yapılmadı. Uygulama kapalıyken sesli alarm verilmez. Güncel APK kanıtı Releases içindeki `verification.json` dosyasındadır.
+0.7.1 parolalı yedek sürümüdür. [Şifreli yedek kullanımı ve testleri](docs/ENCRYPTED_BACKUPS.md). Parola unutulursa yedek kurtarılamaz; eski açık JSON kopyalarını yeniden şifreli dışa aktarın. Android sistem dosya seçicisi, force-stop sonrası sayaç/kayıt kalıcılığı, dört mobil ekran genişliği, 10 Android kontrolü ve 12 web güvenlik senaryosu geçti. npm audit bilinen açık bildirmedi. [Sürüm ve test ayrıntıları](docs/RELEASE_0.7.0.md). Fiziksel telefon testi henüz yapılmadı. Uygulama kapalıyken sesli alarm verilmez. Güncel APK kanıtı Releases içindeki `verification.json` dosyasındadır.
 
 Hesap, veritabanı, uzak API ve Android internet izni yoktur. Ürünler, listeler ve tercihler cihazda tutulur. Tarifler ev mutfağı yorumlarıdır; yaklaşık süreler ve ön hazırlıklar tariflerde belirtilir.
 
